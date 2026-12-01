@@ -615,8 +615,9 @@ article > .film-feature { margin-top: var(--section); }
    for focus and you shoot the instant the picture is sharp. Each shot is two invisible tap
    targets over the picture; the one that counts as sharp is only on top while the picture is in
    focus. Its timing, the gold focus point and the blur all follow the same clock (build.py,
-   game_css). The radio buttons remember each shot, a counter adds up the sharp ones, and "Play
-   again" resets the form. */
+   game_css). Pressing holds the whole round still, like a captured frame, so the shot is decided
+   the instant you press and letting go always lands on the same target. The radio buttons
+   remember each shot, a counter adds up the sharp ones, and "Play again" resets the form. */
 .cm-band { display: none; padding: var(--section) var(--side); background: var(--night); color: var(--on-dark); }
 .cm { max-width: 880px; margin: 0 auto; text-align: center; counter-reset: sharp; }
 .cm input { position: absolute; opacity: 0; pointer-events: none; }
@@ -661,6 +662,8 @@ article > .film-feature { margin-top: var(--section); }
 .cm-take { position: absolute; inset: 0; z-index: 3; cursor: crosshair; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
 .cm-now { z-index: 4; visibility: hidden; }
 .cm-round:has(.cm-take:active) .cm-button::after { transform: scale(0.82); }
+.cm-round:has(.cm-take:active) .cm-vf img, .cm-round:has(.cm-take:active) .cm-soft, .cm-round:has(.cm-take:active) .cm-lock,
+.cm-round:has(.cm-take:active) .cm-dot, .cm-round:has(.cm-take:active) .cm-take { animation-play-state: paused; }
 @media (hover: hover) { .cm-round:hover .cm-button { border-color: #d9b77c; } }
 .cm-score { margin: 0; }
 .cm-end { display: none; margin: 16px auto 0; max-width: 520px; color: rgba(244, 238, 230, 0.8); }

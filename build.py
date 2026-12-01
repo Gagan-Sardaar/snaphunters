@@ -1317,7 +1317,9 @@ GAME = [('Ring-Ceremony-Seerat-Manik', '24', 'The ring', (0.53, 0.42)),
         ('Wedding-Jatin-Shailja', '7', 'The entrance', (0.51, 0.40)),
         ('Pre-Wedding-Vishakha-Jagdeep', '32', 'The trick shot', (0.51, 0.38))]
 # For each shot: seconds the lens takes to hunt round once, and seconds the picture stays sharp.
-GAME_SPEED = [(2.6, 0.55), (2.1, 0.36), (1.7, 0.24)]
+# Most people need about a third of a second to react, so even the fastest shot can be caught.
+GAME_SPEED = [(2.6, 0.8), (2.2, 0.55), (1.8, 0.4)]
+GAME_GRACE = 0.12   # seconds a shot still counts while the picture starts to soften again
 GAME_SIZES = '(min-width: 960px) 880px, calc(100vw - 48px)'
 
 
@@ -1326,25 +1328,28 @@ def alt_of(slug, pid):
 
 
 def game_css(i, cycle, sharp, focus, soft):
-    """One shot's timing. The picture turns sharp at 60% of each hunt; the gold focus point and the
-    moment a tap counts as sharp follow the same clock, with a breath of grace for a human finger."""
+    """One shot's timing. The lens hunts, nearly finds focus twice but stays clearly soft, backs off,
+    then snaps sharp at 55% of each hunt. The gold focus point and the moment a press counts as
+    sharp follow the same clock, and both end together after the grace, while the picture still
+    looks sharp; then it softens quickly."""
     def pc(x):
         return '{:.2f}'.format(x).rstrip('0').rstrip('.')
-    s, e = 60.0, 60.0 + 100 * sharp / cycle
-    late = e + 100 * 0.08 / cycle
-    v = dict(i=i, c=pc(cycle), s=pc(s), s0=pc(s - 0.01), a=pc(s - 1), p=pc(s + min(3, (e - s) / 2)), e=pc(e), e1=pc(e + 0.01), b=pc(e + 2),
-             g=pc(late), g1=pc(late + 0.01), fx=pc(focus[0]), fy=pc(focus[1]), soft=soft)
+    s = 55.0
+    e = s + 100 * sharp / cycle
+    g = e + 100 * GAME_GRACE / cycle
+    v = dict(i=i, c=pc(cycle), s=pc(s), s0=pc(s - 0.01), p=pc(s + min(3, (e - s) / 2)), e=pc(e), g=pc(g),
+             g1=pc(g + 0.01), b=pc(g + 4), fx=pc(focus[0]), fy=pc(focus[1]), soft=soft)
     return ('.cm-r{i},.cm-f{i}{{--fx:{fx};--fy:{fy};--soft:url("{soft}")}}'
             '.cm-r{i} .cm-soft{{animation:cm-hunt{i} {c}s linear infinite}}'
             '.cm-r{i} .cm-vf img{{animation:cm-breathe{i} {c}s linear infinite}}'
             '.cm-r{i} .cm-lock,.cm-r{i} .cm-dot{{animation:cm-lock{i} {c}s linear infinite}}'
             '.cm-r{i} .cm-now{{animation:cm-window{i} {c}s linear infinite}}'
-            '@keyframes cm-hunt{i}{{0%{{opacity:1}}20%{{opacity:.5}}32%{{opacity:.95}}{a}%{{opacity:.4}}'
-            '{s}%,{e}%{{opacity:0}}{b}%{{opacity:.55}}100%{{opacity:1}}}}'
-            '@keyframes cm-breathe{i}{{0%,{s0}%{{transform:scale(1.012)}}{s}%,{e}%{{transform:none}}'
+            '@keyframes cm-hunt{i}{{0%{{opacity:1}}16%{{opacity:.7}}30%{{opacity:1}}46%{{opacity:.74}}{s0}%{{opacity:.92}}'
+            '{s}%,{e}%{{opacity:0}}{g}%{{opacity:.1}}{b}%{{opacity:.7}}100%{{opacity:1}}}}'
+            '@keyframes cm-breathe{i}{{0%,{s0}%{{transform:scale(1.012)}}{s}%,{g}%{{transform:none}}'
             '{b}%,100%{{transform:scale(1.012)}}}}'
             '@keyframes cm-lock{i}{{0%,{s0}%{{opacity:0;transform:scale(1.25)}}{s}%{{opacity:1;transform:scale(1.25)}}'
-            '{p}%,{e}%{{opacity:1;transform:none}}{e1}%,100%{{opacity:0}}}}'
+            '{p}%,{g}%{{opacity:1;transform:none}}{g1}%,100%{{opacity:0}}}}'
             '@keyframes cm-window{i}{{0%,{s0}%{{visibility:hidden}}{s}%,{g}%{{visibility:visible}}'
             '{g1}%,100%{{visibility:hidden}}}}').format(**v)
 
