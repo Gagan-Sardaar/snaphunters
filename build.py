@@ -409,6 +409,17 @@ SPECULATION = ('<script type="speculationrules">'
                '{"prerender":[{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>')
 
 
+def served(doc):
+    """Each page the way Cloudflare Pages serves it. Links point to /about rather than about.html:
+    Cloudflare sends every .html address on to its short form, which would cost a wasted round trip
+    on each click. The homepage is ./ (or / on the page-not-found page, which can appear at any
+    address). And email addresses are marked so that Cloudflare's Email Address Obfuscation, which
+    is on by default, leaves them as they are instead of adding a script to decode them."""
+    doc = re.sub(r'href="(/?)index\.html(#[^"]*)?"', lambda m: 'href="{}{}"'.format(m.group(1) or './', m.group(2) or ''), doc)
+    doc = re.sub(r'href="(/?[A-Za-z0-9_-]+)\.html(#[^"]*)?"', r'href="\1\2"', doc)
+    return re.sub(r'(<a [^>]*href="mailto:[^"]*"[^>]*>.*?</a>)', r'<!--email_off-->\1<!--/email_off-->', doc)
+
+
 WRITTEN = set()   # every page this build writes
 
 
@@ -496,7 +507,7 @@ def page(path, title, desc, body, current=None, lang='en', root='', share=None, 
 </html>
 '''.format(lang=lang, title=E(title), desc=E(desc), brand=BRAND, root=root, head='\n'.join(head), theme=theme,
            body_class=' class="{}"'.format(body_class) if body_class else '', top=top, body=body, bottom=bottom)
-    (SITE / path).write_text(doc.replace('@@CSS@@', page_css_for(doc, root, page_css)), encoding='utf-8')
+    (SITE / path).write_text(served(doc.replace('@@CSS@@', page_css_for(doc, root, page_css))), encoding='utf-8')
     WRITTEN.add(path)
 
 
@@ -1294,14 +1305,104 @@ def ebook(lang):
          data_ld=(book,), alternates=alternates)
 
 
+# ---- Page not found ---------------------------------------------------------------------
+# The 404 page plays on focus ("This page is out of focus"), shows the way back, and offers a small
+# game: the lens hunts for focus and you shoot the instant the picture is sharp, when the focus
+# point glows gold. Three real moments from the portfolio, each (page name, photo number, name of
+# the moment, where the focus point sits across and down as a share of the photo). It runs in the
+# stylesheet like the rest of the site; anyone whose device asks for less motion does not see it.
+GAME = [('Ring-Ceremony-Seerat-Manik', '24', 'The ring', (0.53, 0.42)),
+        ('Wedding-Jatin-Shailja', '7', 'The entrance', (0.51, 0.40)),
+        ('Pre-Wedding-Vishakha-Jagdeep', '32', 'The trick shot', (0.51, 0.38))]
+# For each shot: seconds the lens takes to hunt round once, and seconds the picture stays sharp.
+GAME_SPEED = [(2.6, 0.55), (2.1, 0.36), (1.7, 0.24)]
+GAME_SIZES = '(min-width: 960px) 880px, calc(100vw - 48px)'
+
+
+def alt_of(slug, pid):
+    return next((p['alt'] for c in GAL[slug]['chapters'] for b in c['blocks'] for p in b['photos'] if p['id'] == pid), '')
+
+
+def game_css(i, cycle, sharp, focus, soft):
+    """One shot's timing. The picture turns sharp at 60% of each hunt; the gold focus point and the
+    moment a tap counts as sharp follow the same clock, with a breath of grace for a human finger."""
+    def pc(x):
+        return '{:.2f}'.format(x).rstrip('0').rstrip('.')
+    s, e = 60.0, 60.0 + 100 * sharp / cycle
+    late = e + 100 * 0.08 / cycle
+    v = dict(i=i, c=pc(cycle), s=pc(s), s0=pc(s - 0.01), a=pc(s - 1), p=pc(s + min(3, (e - s) / 2)), e=pc(e), e1=pc(e + 0.01), b=pc(e + 2),
+             g=pc(late), g1=pc(late + 0.01), fx=pc(focus[0]), fy=pc(focus[1]), soft=soft)
+    return ('.cm-r{i},.cm-f{i}{{--fx:{fx};--fy:{fy};--soft:url("{soft}")}}'
+            '.cm-r{i} .cm-soft{{animation:cm-hunt{i} {c}s linear infinite}}'
+            '.cm-r{i} .cm-vf img{{animation:cm-breathe{i} {c}s linear infinite}}'
+            '.cm-r{i} .cm-lock,.cm-r{i} .cm-dot{{animation:cm-lock{i} {c}s linear infinite}}'
+            '.cm-r{i} .cm-now{{animation:cm-window{i} {c}s linear infinite}}'
+            '@keyframes cm-hunt{i}{{0%{{opacity:1}}20%{{opacity:.5}}32%{{opacity:.95}}{a}%{{opacity:.4}}'
+            '{s}%,{e}%{{opacity:0}}{b}%{{opacity:.55}}100%{{opacity:1}}}}'
+            '@keyframes cm-breathe{i}{{0%,{s0}%{{transform:scale(1.012)}}{s}%,{e}%{{transform:none}}'
+            '{b}%,100%{{transform:scale(1.012)}}}}'
+            '@keyframes cm-lock{i}{{0%,{s0}%{{opacity:0;transform:scale(1.25)}}{s}%{{opacity:1;transform:scale(1.25)}}'
+            '{p}%,{e}%{{opacity:1;transform:none}}{e1}%,100%{{opacity:0}}}}'
+            '@keyframes cm-window{i}{{0%,{s0}%{{visibility:hidden}}{s}%,{g}%{{visibility:visible}}'
+            '{g1}%,100%{{visibility:hidden}}}}').format(**v)
+
+
 def not_found():
-    body = '''<section class="page-head roomy">
+    root = '/'
+    shots = [(s, key(slug, pid), title, focus, pid) for slug, pid, title, focus in GAME
+             for s in stories if s['slug'] == slug]
+    css, rounds, frames = [], [], []
+    for i, ((s, k, title, focus, pid), (cycle, sharp)) in enumerate(zip(shots, GAME_SPEED), 1):
+        soft = soft_copy(k)
+        css.append(game_css(i, cycle, sharp, focus, soft if soft.startswith('data:') else root + soft))
+        said = ('' if i == 1 else '<span class="cm-flash"></span><span class="cm-said hit">Sharp.</span>'
+                '<span class="cm-said miss">Missed focus.</span>')
+        ahead = ''.join(img(sk, GAME_SIZES, '', root=root, cls='ahead') for _, sk, _, _, _ in shots[1:]) if i == 1 else ''
+        rounds.append('''<div class="cm-round cm-r{i}">
+<div class="cm-vf">{img}<span class="cm-soft"></span><span class="cm-af"></span><span class="cm-lock"></span>
+<span class="cm-hud"><span>{i} / {n} · {title}</span><span class="cm-afc"><span class="cm-dot"></span>AF-C</span></span>{said}</div>
+<p class="cm-shutter"><span class="cm-button"></span><span><span class="hint-touch">Tap</span><span class="hint-mouse">Click</span> the picture when it turns sharp</span></p>
+<label for="cm{i}-miss" class="cm-take"></label><label for="cm{i}-hit" class="cm-take cm-now"></label>{ahead}
+</div>'''.format(i=i, n=len(shots), title=E(title), img=img(k, GAME_SIZES, alt_of(s['slug'], pid) or names(s), root=root),
+                 said=said, ahead=ahead))
+        frames.append('<a class="cm-frame cm-f{i}" href="{root}{slug}.html" tabindex="-1"><span class="cm-pic">{img}<span class="cm-soft"></span></span>'
+                      '<span class="cm-tag hit">Sharp</span><span class="cm-tag miss">Missed</span>'
+                      '<span class="cm-who">{n}</span><span class="cm-kind">{kind}</span></a>'
+                      .format(i=i, root=root, slug=s['slug'], img=img(k, GAME_SIZES, '', root=root), n=E(names(s)), kind=E(s['type'])))
+    radios = ''.join('<input type="radio" name="cm{0}" id="cm{0}-hit" class="cm-hit" tabindex="-1">'
+                     '<input type="radio" name="cm{0}" id="cm{0}-miss" tabindex="-1">'.format(i)
+                     for i in range(1, len(shots) + 1))
+    body = '''<section class="page-head roomy lost">
 <p class="label rise">404</p>
-<h1 class="display rise rise-2">This page has <em>moved</em></h1>
-<p class="intro rise rise-3">The page you were looking for is not here any more.</p>
+<h1 class="display rise rise-2">This page is out of <em>focus</em></h1>
+<p class="intro rise rise-3">The page you were looking for is not here any more, but every story we have photographed still is.</p>
 <p class="actions rise rise-3"><a class="button" href="/stories.html">See our work</a><a class="button" href="/">Homepage</a></p>
-</section>'''
-    page('404.html', 'Page not found · Snaphunters', 'This page could not be found.', body, root='/')
+</section>
+<section class="cm-band">
+<!-- [html-validate-disable-next wcag/h32 -- the game never sends anything: its only button resets it] -->
+<form class="cm" id="game" aria-hidden="true" autocomplete="off">
+{radios}
+<div class="cm-head">
+<p class="label">A photographer's game</p>
+<h2 class="headline">Catch the <em>moment</em></h2>
+<p>The lens is hunting for focus. Shoot the instant the picture turns sharp and the focus point glows gold: {words} moments, each a little faster than the last.</p>
+</div>
+{rounds}
+<div class="cm-result"><span class="cm-flash"></span>
+<p class="label">Your contact sheet</p>
+<p class="headline cm-score"><span class="cm-n"></span> of {n}, <em>tack sharp</em></p>
+<p class="cm-end all">Every moment caught. You would make a fine second shooter.</p>
+<p class="cm-end some">Weddings move fast. That is why we never look away.</p>
+<p class="cm-end none">Those moments got away. At a wedding, we make sure none do.</p>
+<div class="cm-sheet">{frames}</div>
+<p class="actions"><button type="reset" class="button on-dark" tabindex="-1">Play again</button><a class="button on-dark" href="/stories.html" tabindex="-1">See the real moments</a></p>
+</div>
+</form>
+</section>'''.format(radios=radios, rounds='\n'.join(rounds), frames=''.join(frames), n=len(shots),
+                    words=['two', 'three', 'four', 'five'][len(shots) - 2] if 2 <= len(shots) <= 5 else len(shots))
+    page('404.html', 'Page not found · Snaphunters',
+         'This page could not be found. See the wedding stories of Snaphunters, or play a quick photographer\'s game.',
+         body, root=root, page_css=''.join(css), italic=True)
 
 
 def static_files():
@@ -1311,12 +1412,23 @@ def static_files():
     old = ['Wedding-Collection', 'Pre-Wedding-Collection', 'Ring-Ceremony-Collection']
     (SITE / '_redirects').write_text(
         ''.join('/{p} /stories 301\n/{p}.html /stories 301\n'.format(p=p) for p in old), encoding='utf-8')
-    # Photos and fonts never change under the same name (a changed photo gets a new name), so
-    # browsers keep them for a year. Pages are checked again on each visit, so changes show at once.
+    # Headers for Cloudflare Pages. Every page: basic protections, always HTTPS, and no showing the
+    # site inside another site's frame. Photos and fonts never change under the same name (a changed
+    # photo gets a new name), so browsers keep them for a year; pages are checked again on each
+    # visit, so changes show at once. The pages.dev addresses Cloudflare also gives the site stay out
+    # of search results, so Google only lists the real domain.
     (SITE / '_headers').write_text('''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
+  X-Frame-Options: SAMEORIGIN
+
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
 
 /img/*
   Cache-Control: public, max-age=31536000, immutable

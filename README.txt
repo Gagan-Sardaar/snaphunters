@@ -8,21 +8,23 @@ as a timeline or as a slideshow.
 
 WHERE THIS FOLDER IS
 --------------------
-For now it sits inside your old site folder ("Snaphunters - HTML"). Before you
-upload the old site to Cloudflare again, drag "Snaphunters - New" out into
-Downloads so it is not uploaded with it. Everything keeps working after the move.
+The whole project is on GitHub (github.com/Gagan-Sardaar/snaphunters), and Cloudflare Pages
+publishes the website from there (see PUBLISHING ON CLOUDFLARE PAGES). This folder on your Mac
+is where changes are made and checked before they go up. It sits inside your old site folder
+for now; it can be moved anywhere (for example into Documents) and everything keeps working.
 
 
 WHAT IS IN THIS FOLDER
 ----------------------
-site/           The finished website. This is the folder you upload to Cloudflare Pages.
-                Pages: Home, Stories, Films, About, Contact, two pages per couple
-                (timeline and slideshow), a watch page per film and the two e-book pages
-                (linked from the footer).
+site/           The finished website, which Cloudflare Pages publishes.
+                Pages: Home, Portfolio, Films, About, Contact, two pages per couple
+                (timeline and slideshow), a watch page per film, the two e-book pages
+                (linked from the footer) and the page-not-found page with its game.
 content.json    The words that change: each couple's names, type, city, year, story and film link.
 galleries.json  How each couple's story is laid out: chapters, photos, layouts, descriptions.
 build.py        Rebuilds every page in site/ from content.json and galleries.json (under a second).
 images.py       Makes the website's photos in site/img/ (400, 800, 1200 and 2000 px WebP files).
+preview.py      Shows site/ on your Mac exactly the way Cloudflare Pages serves it.
 src/            Stylesheet, fonts, logo, icons and e-book pictures used by the build.
 manifest.json   Written by images.py (every photo's sizes and fingerprint). Do not edit it.
 gallery-sheets/ One picture per couple showing every photo with its number (for galleries.json).
@@ -30,14 +32,14 @@ gallery-sheets/ One picture per couple showing every photo with its number (for 
 
 LOOK AT IT
 ----------
-On your Mac: double-click "Preview website.command". It starts a small local web
-server and opens the site at http://localhost:8000 in your browser. Close the
-Terminal window to stop it. (If macOS refuses to open it, right-click it > Open.)
+On your Mac: double-click "Preview website.command". It opens the site at
+http://localhost:8000 and serves it exactly the way Cloudflare Pages will: short addresses
+such as /about, old .html addresses sent on to them, and the page-not-found page for any
+address that does not exist (try http://localhost:8000/anything). Close the Terminal window
+to stop it. (If macOS refuses to open it, right-click it > Open.)
 
-On your phone, without touching the live site:
-  Cloudflare dashboard > Workers & Pages > Create > Pages > Upload assets.
-  Create a NEW project (for example "snaphunters-v2") and drop in the site folder.
-  You get a pages.dev link to open on any phone. Your current site is not changed.
+On your phone: every version Cloudflare publishes has its own pages.dev address (see
+PUBLISHING ON CLOUDFLARE PAGES), so it can be checked anywhere before it goes on your domain.
 
 
 OPTIONAL DETAILS
@@ -178,6 +180,18 @@ Harman & Minakshi, whose photo story is a pre-wedding and whose film is the wedd
 Then run   python3 build.py
 
 
+PAGE NOT FOUND
+--------------
+Anyone who follows an old or mistyped link lands on "This page is out of focus": the way back
+to the Portfolio and the homepage, and a small game, Catch the moment. The lens hunts for focus
+over a real photograph and the visitor taps the instant it turns sharp, when the focus point
+glows gold. Three moments (Seerat & Manik's ring, Jatin & Shailja's entrance and Vishakha &
+Jagdeep's trick shot), each a little faster than the last, then a contact sheet with the score
+and links to the three stories. Like the rest of the site it runs without JavaScript; visitors
+whose device asks for less motion see the page without the game. To use other photos or change
+the pace, edit GAME and GAME_SPEED in build.py and run it.
+
+
 QUOTES FROM COUPLES
 -------------------
 Short quotes show on the homepage, on About and on each couple's own page.
@@ -306,9 +320,45 @@ The site is written for couples and families who are not used to websites:
   screen reader; text is large enough to read and passes contrast checks.
 
 
+PUBLISHING ON CLOUDFLARE PAGES
+------------------------------
+GitHub holds the whole project; Cloudflare Pages copies the finished site/ folder from it and
+puts it online. Nothing is built on Cloudflare, so what you check with "Preview website.command"
+is exactly what goes live.
+
+Your current site was uploaded to Cloudflare by hand, and a project made that way cannot be
+connected to GitHub later, so the new site goes into a new Pages project:
+1. Cloudflare dashboard > Workers & Pages > Create > Pages > connect to Git (GitHub). Let
+   Cloudflare see the snaphunters repository and choose it.
+2. Settings: Production branch: main. Framework preset: None. Build command: leave it empty.
+   Build output directory: site. Then Save and Deploy.
+3. A minute or two later the site is at <project name>.pages.dev. Check it on your phone and
+   computer. (pages.dev addresses are kept out of Google on purpose, in site/_headers, so only
+   your domain is ever listed.)
+4. When you are happy, move your domain. In the OLD project: Custom domains > the three dots
+   beside snaphunters.in > Remove domain. In the NEW project: Custom domains > Set up a custom
+   domain > snaphunters.in (and www.snaphunters.in if you use it). Cloudflare sets up the DNS
+   record and HTTPS itself; allow a few minutes for the switch.
+5. Set SITE_URL near the top of build.py to the address (for example 'https://snaphunters.in'),
+   run python3 build.py and push. That adds canonical links, link-preview pictures for
+   WhatsApp, Instagram and Facebook, and the sitemap for Google (submit
+   https://snaphunters.in/sitemap.xml in Google Search Console).
+
+After that, every change is: edit, run python3 build.py, check with the preview, then commit
+and push to GitHub (GitHub Desktop is the easiest way, or ask Claude). Cloudflare publishes each
+push by itself in about a minute, and any earlier version can be put back from the project's
+Deployments list.
+
+The site has no JavaScript; keep it that way on Cloudflare: leave Rocket Loader off, and turn
+on Web Analytics only if you are happy for it to add its small script (the analytics in the
+Cloudflare dashboard itself need nothing on the pages). Email addresses on the pages are marked
+so that Cloudflare's Email Address Obfuscation, which is on by default, leaves them alone.
+
+
 REQUIREMENTS
 ------------
-Python 3 (for the preview and build.py) and Pillow (for images.py):
+Python 3 (for the preview and build.py) and Pillow (for images.py, and for build.py's
+link-preview pictures and the homepage's soft opening photo):
     python3 -m pip install --user pillow
 images.py finds the old site by itself when this folder sits beside it or inside it.
 If it is somewhere else:
@@ -318,8 +368,11 @@ If images.py is stopped part way, run it again: it carries on where it left off.
 
 ADDRESSES AND REDIRECTS
 -----------------------
-The 17 story pages keep their old addresses; their slideshow pages sit beside them.
-site/_redirects sends the three old collection pages to the new Portfolio page
-(stories.html). site/_headers sets caching and basic security headers on Cloudflare Pages.
-site/404.html is shown for unknown addresses. site/robots.txt lets every search engine and
-AI search crawler in (Google, Bing, ChatGPT search, Perplexity, Claude).
+Pages link to each other by their short addresses (/about, /Wedding-Arshdeep-Tania), the form
+Cloudflare Pages serves, so no click waits for a redirect; old .html addresses from Google or
+Instagram are sent on to the short ones. The 17 story pages keep their old names; their
+slideshow pages sit beside them. site/_redirects sends the three old collection pages to the
+Portfolio page. site/_headers sets caching, HTTPS and basic security headers, and keeps the
+pages.dev addresses out of search results. site/404.html is shown for unknown addresses.
+site/robots.txt lets every search engine and AI search crawler in (Google, Bing, ChatGPT
+search, Perplexity, Claude).
