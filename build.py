@@ -61,6 +61,11 @@ AVAILABILITY = WHATSAPP + '?text=' + quote("Hi Snap Hunters, I'd like to check y
 # On phones and tablets a small "Check availability" button stays in the corner once the first
 # screen has scrolled away (computers have it at the top of every page instead).
 FLOATING_BUTTON = True
+# The e-book for photographers: an English and a Hindi page, each with its Razorpay payment link.
+# False takes it off the site: no e-book pages, no footer link, nothing in the sitemap, and its
+# old addresses send visitors to the homepage. Its words and payment links stay in content.json,
+# so True brings it all back.
+SHOW_EBOOK = False
 INSTAGRAM = 'https://www.instagram.com/snaphunters.in/'
 YOUTUBE = 'https://www.youtube.com/@snaphunters5485'
 FACEBOOK = 'https://www.facebook.com/snaphunters2018/'
@@ -473,14 +478,15 @@ def page(path, title, desc, body, current=None, lang='en', root='', share=None, 
 <div class="wrap footer-grid">
 <div><p class="footer-name">{brand}</p><p>Wedding photographs and films,<br>{region}, India</p></div>
 <div><p class="label">Contact</p><p><a href="{wa}">Check availability on WhatsApp</a><br><a href="{tel}">{phone}</a><br><a href="mailto:{email}">{email}</a><br><a href="{call}">Check availability on a video call</a></p></div>
-<div><p class="label">Pages</p><p><a href="{root}stories.html">Portfolio</a><br><a href="{root}films.html">Films</a><br><a href="{root}about.html">About</a><br><a href="{root}contact.html">Contact</a><br><a href="{root}e-book-english.html">E-book for photographers</a></p></div>
+<div><p class="label">Pages</p><p><a href="{root}stories.html">Portfolio</a><br><a href="{root}films.html">Films</a><br><a href="{root}about.html">About</a><br><a href="{root}contact.html">Contact</a>{ebook}</p></div>
 <div><p class="label">Follow</p><p><a href="{ig}">Instagram</a><br><a href="{yt}">YouTube</a><br><a href="{fb}">Facebook</a></p></div>
 </div>
 <p class="fine wrap">© {year} {brand} · Wedding photography and films, {region}, India</p>
 </footer>
 '''.format(follow=''.join(img(cover(s), THUMB, '', root=root) for s in stories[3:9]), brand=BRAND, root=root,
            wa=E(AVAILABILITY), tel=TEL, phone=PHONE, email=EMAIL, call=CALL, ig=INSTAGRAM, yt=YOUTUBE, fb=FACEBOOK,
-           year=YEAR, region=REGION)
+           year=YEAR, region=REGION,
+           ebook='<br><a href="{}e-book-english.html">E-book for photographers</a>'.format(root) if SHOW_EBOOK else '')
     if chrome and FLOATING_BUTTON and path not in ('contact.html', '404.html'):
         bottom += '<a class="cta-float" href="{}">Check availability</a>\n'.format(E(AVAILABILITY))
     doc = '''<!DOCTYPE html>
@@ -1417,8 +1423,12 @@ def static_files():
     for f in ('favicon.png', 'apple-touch-icon.png', 'logo.svg'):
         shutil.copy(ROOT / 'src' / 'icons' / f, SITE / f)
     old = ['Wedding-Collection', 'Pre-Wedding-Collection', 'Ring-Ceremony-Collection']
-    (SITE / '_redirects').write_text(
-        ''.join('/{p} /stories 301\n/{p}.html /stories 301\n'.format(p=p) for p in old), encoding='utf-8')
+    rules = ''.join('/{p} /stories 301\n/{p}.html /stories 301\n'.format(p=p) for p in old)
+    if not SHOW_EBOOK:
+        # While the e-book is off its addresses go to the homepage, as a temporary (302) move. A
+        # redirect wins even over an old copy Cloudflare may still keep, so the pages go at once.
+        rules += ''.join('/{p} / 302\n/{p}.html / 302\n'.format(p=p) for p in ('e-book-english', 'e-book-hindi'))
+    (SITE / '_redirects').write_text(rules, encoding='utf-8')
     # Headers for Cloudflare Pages. Every page: basic protections, always HTTPS, and no showing the
     # site inside another site's frame. Photos and fonts never change under the same name (a changed
     # photo gets a new name), so browsers keep them for a year; pages are checked again on each
@@ -1460,7 +1470,7 @@ def sitemap():
     today = datetime.date.today().isoformat()
     pages = ['index.html', 'stories.html', 'films.html'] + [s['slug'] + '.html' for s in by_section] + \
             [film_file(s) for s in films_sorted()] + \
-            ['about.html', 'contact.html', 'e-book-english.html', 'e-book-hindi.html']
+            ['about.html', 'contact.html'] + (['e-book-english.html', 'e-book-hindi.html'] if SHOW_EBOOK else [])
     urls = ''.join('<url><loc>{}</loc><lastmod>{}</lastmod></url>'.format(page_url(p), today) for p in pages)
     (SITE / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -1482,8 +1492,9 @@ if __name__ == '__main__':
         film_page(s, films_sorted())
     about()
     contact()
-    ebook('en')
-    ebook('hi')
+    if SHOW_EBOOK:
+        ebook('en')
+        ebook('hi')
     not_found()
     sitemap()
     print('{} pages built{}.'.format(len(WRITTEN), '' if SITE_URL else

@@ -18,8 +18,8 @@ WHAT IS IN THIS FOLDER
 ----------------------
 site/           The finished website, which Cloudflare Pages publishes.
                 Pages: Home, Portfolio, Films, About, Contact, two pages per couple
-                (timeline and slideshow), a watch page per film, the two e-book pages
-                (linked from the footer) and the page-not-found page with its game.
+                (timeline and slideshow), a watch page per film and the page-not-found
+                page with its game. (The two e-book pages are switched off for now: THE E-BOOK.)
 content.json    The words that change: each couple's names, type, city, year, story and film link.
 galleries.json  How each couple's story is laid out: chapters, photos, layouts, descriptions.
 build.py        Rebuilds every page in site/ from content.json and galleries.json (under a second).
@@ -221,9 +221,22 @@ share of the photo's width and height from 0 to 1. It is set to the bride's face
 (0.60 across, 0.50 down). Update it whenever you change HERO.
 
 
+THE E-BOOK
+----------
+The e-book for photographers (an English and a Hindi page, each with its Razorpay payment link)
+is switched off for now: SHOW_EBOOK = False near the top of build.py. While it is off its pages
+are not built, the footer does not link to it, the sitemap leaves it out, and its old addresses
+(/e-book-english and /e-book-hindi) send visitors to the homepage. Its words, pictures and
+payment links stay in content.json and src/, so nothing is lost.
+To bring it back: set SHOW_EBOOK = True, run python3 build.py, then commit and push.
+To switch it off again later: set False, run build.py, and delete site/e-book-english.html,
+site/e-book-hindi.html, site/share/ebook-en.jpg and site/share/ebook-hi.jpg (build.py names
+the two pages it no longer makes, but never deletes anything itself).
+
+
 THE NAME AT THE TOP
 -------------------
-WORDMARK = True sets "Snaphunters" in type at the top of every page.
+WORDMARK = True sets "Snap Hunters" in type at the top of every page.
 WORDMARK = False shows the old logo picture (src/icons/logo.svg) instead.
 
 
@@ -283,7 +296,7 @@ Open build.py and fill in SITE_URL near the top with the site's public address,
 for example   SITE_URL = 'https://snaphunters.in'   (no slash at the end).
 Then run   python3 build.py   again. That adds what search engines and AI search
 read: a canonical link on every page, site/sitemap.xml, the sitemap line in
-site/robots.txt, English/Hindi links between the two e-book pages, breadcrumbs,
+site/robots.txt, English/Hindi links between the two e-book pages (when it is on), breadcrumbs,
 and a 1200 x 630 preview picture per page (site/share/) for WhatsApp, Instagram
 and Facebook link previews.
 After the site is live, add it to Google Search Console and Bing Webmaster Tools
@@ -293,12 +306,14 @@ and submit the sitemap address (your address + /sitemap.xml).
 BUSINESS DETAILS
 ----------------
 Phone, WhatsApp, email, Calendly and social links are at the top of build.py.
-WhatsApp currently uses +91 98887 77552 (the same as the phone number).
+WhatsApp currently uses +91 98887 77552 (the same as the phone number). The studio's name is
+there too (BRAND = 'Snap Hunters'; the old spelling 'Snaphunters' is kept for Google so searches
+for it still find the site), and where it is (REGION = 'Punjab').
 
 "Check availability" is the main action everywhere: at the top right of every page on a
 computer, in a small button in the corner on phones and tablets (it appears once the first
 screen has scrolled away), on the homepage and in the "Tell us about your wedding" band. It
-opens WhatsApp with a message already written ("Hi Snaphunters, I'd like to check your
+opens WhatsApp with a message already written ("Hi Snap Hunters, I'd like to check your
 availability. Date: City: Events:"), so a couple only fills in their details and presses send.
 The Contact page has no separate button: its list (WhatsApp, Phone, Email, Video call,
 Instagram) is the way in, and its WhatsApp line opens the same message. Change the message at
