@@ -293,7 +293,7 @@ and submit the sitemap address (your address + /sitemap.xml).
 BUSINESS DETAILS
 ----------------
 Phone, WhatsApp, email, Calendly and social links are at the top of build.py.
-WhatsApp currently uses +91 98782 81568 (the same as the phone number).
+WhatsApp currently uses +91 98887 77552 (the same as the phone number).
 
 "Check availability" is the main action everywhere: at the top right of every page on a
 computer, in a small button in the corner on phones and tablets (it appears once the first

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the Snaphunters website into ./site.
+"""Build the Snap Hunters website into ./site.
 
 Reads content.json (words), galleries.json (how each story is laid out), manifest.json
 (the resized photos, written by images.py) and src/ (stylesheet, fonts, icons).
@@ -45,19 +45,19 @@ SHOW_REMINDERS = False
 # False shows the logo picture instead (src/icons/logo.svg).
 WORDMARK = True
 
-BRAND = 'Snaphunters'
-ALSO_KNOWN_AS = 'Snap Hunters'
+BRAND = 'Snap Hunters'
+ALSO_KNOWN_AS = 'Snaphunters'   # the old spelling, so searches for it still find the studio
 FOUNDER = 'Gaurav Gopal'
-CITY = 'Chandigarh'
-PHONE = '+91 98782 81568'   # non-breaking spaces: the number never wraps
-PHONE_INTL = '+91-98782-81568'
-TEL = 'tel:+919878281568'
-WHATSAPP = 'https://wa.me/919878281568'
+REGION = 'Punjab'   # where the studio is, as the site says it: titles, descriptions, footer
+PHONE = '+91 98887 77552'   # non-breaking spaces: the number never wraps
+PHONE_INTL = '+91-98887-77552'
+TEL = 'tel:+919888777552'
+WHATSAPP = 'https://wa.me/919888777552'
 EMAIL = 'snaphunters2018@gmail.com'
 CALL = 'https://calendly.com/snaphunters2018/30min'
 # "Check availability" opens WhatsApp with this message already written, so a couple only has to
 # fill in their date and city and press send.
-AVAILABILITY = WHATSAPP + '?text=' + quote("Hi Snaphunters, I'd like to check your availability.\nDate: \nCity: \nEvents: ")
+AVAILABILITY = WHATSAPP + '?text=' + quote("Hi Snap Hunters, I'd like to check your availability.\nDate: \nCity: \nEvents: ")
 # On phones and tablets a small "Check availability" button stays in the corner once the first
 # screen has scrolled away (computers have it at the top of every page instead).
 FLOATING_BUTTON = True
@@ -212,8 +212,8 @@ def studio_split():
 <figure class="split-photo reveal">{img}</figure>
 <div class="split-text reveal">
 <p class="label">The studio</p>
-<h2 class="headline">A Chandigarh studio, founded by <em>Gaurav Gopal</em></h2>
-<p>More than 500 couples across India, photographed and filmed with a mix of candid moments and gentle direction.</p>
+<h2 class="headline">A Punjab studio, founded by <em>Gaurav Gopal</em></h2>
+<p>More than 180 couples across India, photographed and filmed with a mix of candid moments and gentle direction.</p>
 <p>Gaurav started out as a freelance photographer in Punjab. His way of working still shapes ours: couples who feel free to be themselves in front of the camera.</p>
 <p class="actions left"><a class="button" href="about.html">About us</a></p>
 </div></div></section>'''.format(img=img(key(slug, pid), SPLIT, alt))
@@ -309,10 +309,10 @@ def fit(facts, mood, limit=160):
 def business():
     d = {'@context': 'https://schema.org', '@type': 'ProfessionalService',
          'name': BRAND, 'alternateName': ALSO_KNOWN_AS,
-         'description': 'Wedding, pre-wedding and ring ceremony photography and wedding films, based in Chandigarh.',
+         'description': 'Wedding, pre-wedding and ring ceremony photography and wedding films, based in Punjab.',
          'founder': {'@type': 'Person', 'name': FOUNDER},
          'telephone': PHONE_INTL, 'email': EMAIL,
-         'address': {'@type': 'PostalAddress', 'addressLocality': CITY, 'addressCountry': 'IN'},
+         'address': {'@type': 'PostalAddress', 'addressRegion': REGION, 'addressCountry': 'IN'},
          'areaServed': {'@type': 'Country', 'name': 'India'},
          'knowsAbout': ['Wedding photography', 'Pre-wedding photography', 'Ring ceremony photography', 'Wedding films'],
          'sameAs': [INSTAGRAM, YOUTUBE, FACEBOOK]}
@@ -468,19 +468,19 @@ def page(path, title, desc, body, current=None, lang='en', root='', share=None, 
 <section class="follow">
 <p class="label">Follow along</p>
 <p class="follow-name"><a href="{ig}">@snaphunters.in</a></p>
-<a class="follow-grid" href="{ig}" aria-label="Snaphunters on Instagram">{follow}</a>
+<a class="follow-grid" href="{ig}" aria-label="Snap Hunters on Instagram">{follow}</a>
 </section>
 <div class="wrap footer-grid">
-<div><p class="footer-name">{brand}</p><p>Wedding photographs and films,<br>{city}, India</p></div>
+<div><p class="footer-name">{brand}</p><p>Wedding photographs and films,<br>{region}, India</p></div>
 <div><p class="label">Contact</p><p><a href="{wa}">Check availability on WhatsApp</a><br><a href="{tel}">{phone}</a><br><a href="mailto:{email}">{email}</a><br><a href="{call}">Check availability on a video call</a></p></div>
 <div><p class="label">Pages</p><p><a href="{root}stories.html">Portfolio</a><br><a href="{root}films.html">Films</a><br><a href="{root}about.html">About</a><br><a href="{root}contact.html">Contact</a><br><a href="{root}e-book-english.html">E-book for photographers</a></p></div>
 <div><p class="label">Follow</p><p><a href="{ig}">Instagram</a><br><a href="{yt}">YouTube</a><br><a href="{fb}">Facebook</a></p></div>
 </div>
-<p class="fine wrap">© {year} {brand} · Wedding photography and films, {city}, India</p>
+<p class="fine wrap">© {year} {brand} · Wedding photography and films, {region}, India</p>
 </footer>
 '''.format(follow=''.join(img(cover(s), THUMB, '', root=root) for s in stories[3:9]), brand=BRAND, root=root,
            wa=E(AVAILABILITY), tel=TEL, phone=PHONE, email=EMAIL, call=CALL, ig=INSTAGRAM, yt=YOUTUBE, fb=FACEBOOK,
-           year=YEAR, city=CITY)
+           year=YEAR, region=REGION)
     if chrome and FLOATING_BUTTON and path not in ('contact.html', '404.html'):
         bottom += '<a class="cta-float" href="{}">Check availability</a>\n'.format(E(AVAILABILITY))
     doc = '''<!DOCTYPE html>
@@ -543,9 +543,9 @@ def home():
 </figure>'''.format(photo=img(k, BLEED, alt, priority=True, cls='hero-photo'), slug=slug, who=E(names(who)))
     body = '''{hero}
 <section class="section intro-block center"><div class="wrap">
-<p class="label reveal">Snaphunters · Chandigarh</p>
+<p class="label reveal">Snap Hunters · Punjab</p>
 <h1 class="display reveal">Wedding stories, told in <em>photographs</em> and film.</h1>
-<p class="lede reveal">A wedding photography and film studio founded by Gaurav Gopal. More than 500 couples across India, photographed with candid moments and gentle direction, so you can simply be yourselves.</p>
+<p class="lede reveal">A wedding photography and film studio founded by Gaurav Gopal. More than 180 couples across India, photographed with candid moments and gentle direction, so you can simply be yourselves.</p>
 <p class="actions reveal"><a class="button" href="stories.html">See our work</a><a class="button" href="{wa}">Check availability</a></p>
 </div></section>
 <section class="section flush-top"><div class="wrap">
@@ -560,9 +560,9 @@ def home():
     hero_css = '.hero{{--ar:{:.4f};--fx:{};--fy:{};--soft:url("{}")}}'.format(ratio(k), *HERO_FOCUS, soft_copy(k))
     site = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': BRAND,
             'alternateName': ALSO_KNOWN_AS, 'url': SITE_URL + '/'} if SITE_URL else None
-    page('index.html', 'Snaphunters · Wedding photography and films in Chandigarh',
-         'Wedding, pre-wedding and ring ceremony stories photographed and filmed by Snaphunters, '
-         'a studio in Chandigarh founded by Gaurav Gopal.',
+    page('index.html', 'Snap Hunters · Wedding photography and films in Punjab',
+         'Wedding, pre-wedding and ring ceremony stories photographed and filmed by Snap Hunters, '
+         'a studio in Punjab founded by Gaurav Gopal.',
          body, share=share_image(k, 'home'), data_ld=(business(), site), page_css=hero_css)
 
 
@@ -586,8 +586,8 @@ def stories_page():
 </section>
 <div class="wrap">{g}</div>
 {e}'''.format(f=filters, g=''.join(groups), e=enquiry())
-    page('stories.html', 'Wedding stories · Snaphunters, Chandigarh',
-         '{} weddings, pre-weddings and ring ceremonies photographed by Snaphunters, a Chandigarh studio. '
+    page('stories.html', 'Wedding stories · Snap Hunters, Punjab',
+         '{} weddings, pre-weddings and ring ceremonies photographed by Snap Hunters, a Punjab studio. '
          'Each couple has its own page of photographs.'.format(len(stories)),
          body, current='stories.html', share=share_image(cover(stories[0]), 'stories'),
          data_ld=(crumbs(('Home', 'index.html'), ('Portfolio', 'stories.html')),))
@@ -741,10 +741,10 @@ def mood_of(s):
 
 def story_title(s, view=''):
     if view:   # the slideshow
-        return '{} · {} · Snaphunters'.format(names(s), view)
-    title = '{} · {} photos · Snaphunters Chandigarh'.format(names(s), s['type'])
+        return '{} · {} · Snap Hunters'.format(names(s), view)
+    title = '{} · {} photos · Snap Hunters Punjab'.format(names(s), s['type'])
     if len(title) > 62:
-        title = '{} · {} photos · Snaphunters'.format(names(s), s['type'])
+        title = '{} · {} photos · Snap Hunters'.format(names(s), s['type'])
     return title
 
 
@@ -792,9 +792,9 @@ def story_page(s, nxt, chapters, seq):
     kind = s['type'].lower()
     where = ''.join(x for x in (' in ' + s['city'] if s['city'] else '', ', ' + str(s['year']) if s['year'] else ''))
     if line:
-        desc = fit('{} photographs of {}{} by Snaphunters, Chandigarh.'.format(s['type'], names(s), where), line)
+        desc = fit('{} photographs of {}{} by Snap Hunters, Punjab.'.format(s['type'], names(s), where), line)
     else:
-        desc = '{} photographs of {}{} by Snaphunters, a wedding photography and film studio in Chandigarh.{}'.format(
+        desc = '{} photographs of {}{} by Snap Hunters, a wedding photography and film studio in Punjab.{}'.format(
             s['type'], names(s), where, ' Includes their film.' if s['film'] else '')
     gallery_ld = {'@context': 'https://schema.org', '@type': 'ImageGallery', 'name': '{}: {}'.format(names(s), kind),
                   'description': desc, 'creator': by_studio()}
@@ -908,7 +908,7 @@ def slideshow_page(s, nxt, chapters, seq):
                  film='<p class="slate-film">{}</p>\n'.format(watch(film_file(s), 'Watch their film', length_text(s), dark=True))
                  if s['film'] else '')
     page(view_file(s, '-slideshow'), story_title(s, 'Slideshow'),
-         'A slideshow of {} photographs of {}: {} by Snaphunters, Chandigarh.'.format(total, names(s), s['type'].lower()),
+         'A slideshow of {} photographs of {}: {} by Snap Hunters, Punjab.'.format(total, names(s), s['type'].lower()),
          body, canonical=view_file(s), page_css=page_css + player_css(total), chrome=False, theme='#100d0b',
          body_class='night', italic=bool(line), share=share_image(cover(s), s['slug']))
 
@@ -1122,8 +1122,8 @@ def films_page():
 {e}'''.format(count=len(films), tabs=''.join(tabs), cards='\n'.join(film_card(s) for s in rest), e=enquiry(),
               feature=film_feature(newest, 'Latest film · ' + film_meta(newest, length=False), E(names(newest)),
                                    mood, first=True))
-    page('films.html', 'Wedding films · Snaphunters, Chandigarh',
-         '{} wedding and pre-wedding films by Snaphunters, a Chandigarh studio. Watch each couple\'s film here.'.format(len(films)),
+    page('films.html', 'Wedding films · Snap Hunters, Punjab',
+         '{} wedding and pre-wedding films by Snap Hunters, a Punjab studio. Watch each couple\'s film here.'.format(len(films)),
          body, current='films.html', share=share_image(key(*FILMS_BAND[:2]), 'films'), page_css=page_css,
          data_ld=(crumbs(('Home', 'index.html'), ('Films', 'films.html')),))
 
@@ -1159,7 +1159,7 @@ def film_page(s, films):
               n=E(names(s)), mood='<p class="mood rise rise-2">{}</p>\n'.format(E(mood)) if mood else '',
               story=view_file(s), url=E(s['film']), more='\n'.join(film_card(f, FILM_MORE) for f in others),
               e=enquiry())
-    desc = '{} by Snaphunters, Chandigarh.'.format(title)
+    desc = '{} by Snap Hunters, Punjab.'.format(title)
     desc = (desc + ' ' + clip(mood, 159 - len(desc))).strip() if mood else desc
     video = {'@context': 'https://schema.org', '@type': 'VideoObject', 'name': title, 'description': desc,
              'thumbnailUrl': [(SITE_URL + '/' + src(k, 1200)) if SITE_URL else 'https://i.ytimg.com/vi/{}/hqdefault.jpg'.format(vid)],
@@ -1170,7 +1170,7 @@ def film_page(s, films):
         video['duration'] = 'PT{}M{}S'.format(s['film_length'] // 60, s['film_length'] % 60)
     if SITE_URL:
         video['url'] = page_url(film_file(s))
-    page(film_file(s), '{} · Snaphunters'.format(title), desc, body, current='films.html',
+    page(film_file(s), '{} · Snap Hunters'.format(title), desc, body, current='films.html',
          share=share_image(k, s['slug'] + '-film'),
          data_ld=(video, crumbs(('Home', 'index.html'), ('Films', 'films.html'), (title, film_file(s)))))
 
@@ -1181,12 +1181,12 @@ def about():
             if SHOW_REMINDERS else '')
     body = '''<section class="page-head">
 <p class="label rise">About</p>
-<h1 class="display rise rise-2">Wedding photographs and films, <em>from Chandigarh</em></h1>
+<h1 class="display rise rise-2">Wedding photographs and films, <em>from Punjab</em></h1>
 </section>
 <section class="section flush-top"><div class="wrap split-grid">
 <figure class="split-photo rise rise-3">{img}{note}</figure>
 <div class="split-text prose rise rise-3">
-<p>Snaphunters is a wedding photography and film studio based in Chandigarh. We have photographed more than 500 couples, and we are always looking forward to the next.</p>
+<p>Snap Hunters is a wedding photography and film studio based in Punjab. We have photographed more than 180 couples, and we are always looking forward to the next.</p>
 <p>The studio was founded by Gaurav Gopal, a civil engineer by qualification and a wedding photographer by heart, who started out as a freelance photographer in Punjab. His way of working still shapes ours: candid moments, gentle direction, and couples who feel comfortable being themselves in front of the camera.</p>
 <p>Every film we make is meant to be a time capsule: a way back to the laughter, the tears of joy and the small moments in between.</p>
 </div>
@@ -1202,9 +1202,9 @@ def about():
 </div></section>
 {quotes}
 {e}'''.format(img=img(key(slug, pid), SPLIT, alt, eager=True), note=note, quotes=quotes_block(), e=enquiry())
-    page('about.html', 'About Snaphunters · Wedding photographers in Chandigarh',
-         'Snaphunters is a wedding photography and film studio in Chandigarh, founded by Gaurav Gopal. '
-         'More than 500 couples photographed across India.',
+    page('about.html', 'About Snap Hunters · Wedding photographers in Punjab',
+         'Snap Hunters is a wedding photography and film studio in Punjab, founded by Gaurav Gopal. '
+         'More than 180 couples photographed across India.',
          body, current='about.html', share=share_image(key(*HERO[:2]), 'home'),
          data_ld=(business(), crumbs(('Home', 'index.html'), ('About', 'about.html'))))
 
@@ -1224,9 +1224,9 @@ def contact():
 </div>
 <figure class="split-photo rise rise-2">{img}</figure>
 </div></section>'''.format(dl=dl, img=img(key(slug, pid), SPLIT, alt, eager=True))
-    page('contact.html', 'Contact Snaphunters · Wedding photographers in Chandigarh',
-         'Check availability for your wedding on WhatsApp or a video call, or call or email Snaphunters. '
-         'Wedding photography and films from Chandigarh.',
+    page('contact.html', 'Contact Snap Hunters · Wedding photographers in Punjab',
+         'Check availability for your wedding on WhatsApp or a video call, or call or email Snap Hunters. '
+         'Wedding photography and films from Punjab.',
          body, current='contact.html', share=share_image(key(*HERO[:2]), 'home'),
          data_ld=(business(), crumbs(('Home', 'index.html'), ('Contact', 'contact.html'))))
 
@@ -1244,14 +1244,14 @@ def ebook(lang):
                  chapters=['Introduction', 'Pre-shoot essentials', 'The posing framework',
                            'Do’s and don’ts of posing couples', 'A message from the author'],
                  main=4, second=2, file='e-book-english.html',
-                 desc='{} An e-book by Gaurav Gopal of Snaphunters, ₹{}.'.format(P[0].rstrip('.') + '.', now))
+                 desc='{} An e-book by Gaurav Gopal of Snap Hunters, ₹{}.'.format(P[0].rstrip('.') + '.', now))
     else:
         t = dict(label=b['link_text']['buy'].split(' ')[0], title=b['heads'][0], sub=P[0],
                  about_label=S[3], about=P[1:4], after=P[4:6], inside=S[4], author_label=S[14],
                  author=P[6:9], buy=b['link_text']['buy'], sample=b['link_text']['sample'],
                  other=('Read in English', 'e-book-english.html', 'en'),
                  chapters=[S[5], S[6], S[9], S[12], S[13]], main=3, second=1, file='e-book-hindi.html',
-                 desc='{} · Gaurav Gopal, Snaphunters · ₹{}'.format(P[0], now))
+                 desc='{} · Gaurav Gopal, Snap Hunters · ₹{}'.format(P[0], now))
     lis = lambda xs: ''.join('<li>{}</li>'.format(E(x)) for x in xs)
     paras = lambda xs: ''.join('<p>{}</p>'.format(E(x)) for x in xs)
     ch = t['chapters']
@@ -1302,7 +1302,7 @@ def ebook(lang):
             'offers': {'@type': 'Offer', 'price': now.replace(',', ''), 'priceCurrency': 'INR',
                        'availability': 'https://schema.org/InStock', 'url': b['links']['buy']}}
     alternates = (('en', 'e-book-english.html'), ('hi', 'e-book-hindi.html'), ('x-default', 'e-book-english.html'))
-    page(t['file'], '{} · E-book · Snaphunters'.format(t['title']), t['desc'], body,
+    page(t['file'], '{} · E-book · Snap Hunters'.format(t['title']), t['desc'], body,
          lang=lang, share=share_image('img/ebook/{}'.format(t['main']), 'ebook-' + lang),
          data_ld=(book,), alternates=alternates)
 
@@ -1407,8 +1407,8 @@ def not_found():
 </form>
 </section>'''.format(radios=radios, rounds='\n'.join(rounds), frames=''.join(frames), n=len(shots),
                     words=['two', 'three', 'four', 'five'][len(shots) - 2] if 2 <= len(shots) <= 5 else len(shots))
-    page('404.html', 'Page not found · Snaphunters',
-         'This page could not be found. See the wedding stories of Snaphunters, or play a quick photographer\'s game.',
+    page('404.html', 'Page not found · Snap Hunters',
+         'This page could not be found. See the wedding stories of Snap Hunters, or play a quick photographer\'s game.',
          body, root=root, page_css=''.join(css), italic=True)
 
 
