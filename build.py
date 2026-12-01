@@ -30,9 +30,11 @@ def E(s):
 
 
 # ---- Settings ----------------------------------------------------------------
-# The site's public address with no slash at the end, for example 'https://snaphunters.in'.
-# Fill it in to switch on canonical links, the sitemap, link previews and language links.
-SITE_URL = ''
+# The site's public address with no slash at the end. It switches on canonical links, the
+# sitemap, link previews and language links. Visitors who type www.snaphunters.in are sent here
+# by a redirect set up in Cloudflare (README: PUBLISHING ON CLOUDFLARE PAGES). Leave it empty
+# ('') for a copy of the site that is not on this address.
+SITE_URL = 'https://snaphunters.in'
 
 # A couple's city, year and few sentences (content.json) and quotes from couples are optional:
 # whatever is filled in shows, and whatever is empty is simply left out. Set this to True to see

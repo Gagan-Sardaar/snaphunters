@@ -2,3 +2,5 @@
 # OAI-SearchBot (ChatGPT search), PerplexityBot and ClaudeBot.
 User-agent: *
 Allow: /
+
+Sitemap: https://snaphunters.in/sitemap.xml

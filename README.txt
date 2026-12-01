@@ -336,13 +336,24 @@ connected to GitHub later, so the new site goes into a new Pages project:
    computer. (pages.dev addresses are kept out of Google on purpose, in site/_headers, so only
    your domain is ever listed.)
 4. When you are happy, move your domain. In the OLD project: Custom domains > the three dots
-   beside snaphunters.in > Remove domain. In the NEW project: Custom domains > Set up a custom
-   domain > snaphunters.in (and www.snaphunters.in if you use it). Cloudflare sets up the DNS
-   record and HTTPS itself; allow a few minutes for the switch.
-5. Set SITE_URL near the top of build.py to the address (for example 'https://snaphunters.in'),
-   run python3 build.py and push. That adds canonical links, link-preview pictures for
-   WhatsApp, Instagram and Facebook, and the sitemap for Google (submit
-   https://snaphunters.in/sitemap.xml in Google Search Console).
+   beside snaphunters.in > Remove domain (and the same for www.snaphunters.in if it is there).
+   In the NEW project: Custom domains > Set up a custom domain > snaphunters.in. Cloudflare
+   sets up the DNS record and HTTPS itself; allow a few minutes for the switch.
+5. Send www to the main address, so anyone who types www.snaphunters.in lands on
+   https://snaphunters.in (one address keeps Google's ranking in one place):
+   a. Cloudflare dashboard > Bulk Redirects > create a list with one entry:
+      Source URL: www.snaphunters.in   Target URL: https://snaphunters.in   Status: 301,
+      with Preserve query string, Subpath matching, Preserve path suffix and Include
+      subdomains all ticked.
+   b. Create a bulk redirect rule that uses the list.
+   c. DNS: there must be a record named www set to Proxied (orange cloud). If there is none,
+      add one: Type A, Name www, IPv4 address 192.0.2.1, Proxied. The address is only a
+      placeholder, because the redirect answers first.
+   Then try www.snaphunters.in/about: it should open https://snaphunters.in/about.
+6. The site's address is already set (SITE_URL near the top of build.py is
+   https://snaphunters.in), so every page has its canonical link, link-preview picture for
+   WhatsApp, Instagram and Facebook, and the sitemap for Google. In Google Search Console, add
+   snaphunters.in and submit https://snaphunters.in/sitemap.xml.
 
 After that, every change is: edit, run python3 build.py, check with the preview, then commit
 and push to GitHub (GitHub Desktop is the easiest way, or ask Claude). Cloudflare publishes each
