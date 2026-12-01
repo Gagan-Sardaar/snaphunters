@@ -1,0 +1,4 @@
+# Mac and Python clutter that should never be uploaded
+.DS_Store
+__pycache__/
+*.pyc

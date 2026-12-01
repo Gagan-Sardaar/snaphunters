@@ -1,0 +1,5270 @@
+{
+ "Wedding-Amrit-Daisy": {
+  "mood": "A palace in the hills: a haldi under falling petals, a morning in the pool and blue-lit nights.",
+  "cover": "19",
+  "chapters": [
+   {
+    "title": "The palace",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "17.1",
+        "alt": "The palace hotel and its gardens seen from above"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "13",
+        "alt": "The palace front at dusk, a red carpet up the steps"
+       },
+       {
+        "id": "15.1",
+        "alt": "Carved balconies on the palace walls"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "17.2",
+        "alt": "The palace among wooded hills"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "A long dining table under a chandelier in a painted hall"
+       },
+       {
+        "id": "15.4",
+        "alt": "Pink bougainvillea over a lantern"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Haldi",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "9.1",
+        "alt": "Family showering the couple with petals at the haldi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10.1",
+        "alt": "The couple kissed on both cheeks at the haldi"
+       },
+       {
+        "id": "9.2",
+        "alt": "Laughing under a shower of petals"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "18",
+        "alt": "Family gathered under a carved archway"
+       },
+       {
+        "id": "10.2",
+        "alt": "Relatives crowding round with haldi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "By the pool",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "7.2",
+        "alt": "The groom lifted high in the pool"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7.1",
+        "alt": "Friends by the palace pool"
+       },
+       {
+        "id": "7.3",
+        "alt": "A big splash in the pool"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Days with family",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "The two families together on a terrace"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "16.1",
+        "alt": "A folk dancer balancing a tower of pots"
+       },
+       {
+        "id": "16.2",
+        "alt": "A dancer in pink with pots stacked on her head"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The couple on a terrace under an old tree"
+       },
+       {
+        "id": "4",
+        "alt": "The couple on the steps beneath a flowering tree"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "11.1",
+        "alt": "Walking through a courtyard under a tree"
+       },
+       {
+        "id": "11.2",
+        "alt": "A quiet moment together on the terrace"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8.1",
+        "alt": "The couple laughing together"
+       },
+       {
+        "id": "8.2",
+        "alt": "Sitting together on a palace terrace"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The wedding",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "The couple in red and white under a painted arch"
+       },
+       {
+        "id": "15.2",
+        "alt": "The bride and groom in a carved doorway"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "Hand in hand at night below the lit palace steps"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Blue nights",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "The couple in a lit pavilion by the water at night"
+       },
+       {
+        "id": "25.1",
+        "alt": "The couple in blue in a night garden"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "25.3",
+        "alt": "Under a scalloped white arch"
+       },
+       {
+        "id": "25.4",
+        "alt": "On the palace steps at night"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "21",
+        "alt": "A night procession under a parasol, in black and white"
+       },
+       {
+        "id": "23",
+        "alt": "The couple small under a single lamp, in black and white"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "17.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2277.JPG",
+    "box": [
+     32,
+     40,
+     2217,
+     1392
+    ]
+   },
+   "13": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2273.JPG",
+    "box": [
+     42,
+     52,
+     2207,
+     2760
+    ]
+   },
+   "15.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2275.JPG",
+    "box": [
+     114,
+     143,
+     1012,
+     1267
+    ]
+   },
+   "17.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2277.JPG",
+    "box": [
+     32,
+     1420,
+     2217,
+     2772
+    ]
+   },
+   "14": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2274.JPG",
+    "box": [
+     133,
+     165,
+     2117,
+     2647
+    ]
+   },
+   "15.4": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2275.JPG",
+    "box": [
+     1255,
+     1569,
+     2125,
+     2655
+    ]
+   },
+   "9.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2269.JPG",
+    "box": [
+     2,
+     2,
+     1696,
+     1063
+    ]
+   },
+   "10.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2270.JPG",
+    "box": [
+     205,
+     255,
+     2045,
+     1404
+    ]
+   },
+   "9.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2269.JPG",
+    "box": [
+     187,
+     1212,
+     1514,
+     1974
+    ]
+   },
+   "18": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2278.JPG",
+    "box": [
+     46,
+     56,
+     2203,
+     2756
+    ]
+   },
+   "10.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2270.JPG",
+    "box": [
+     205,
+     1408,
+     2045,
+     2557
+    ]
+   },
+   "7.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2267.JPG",
+    "box": [
+     846,
+     1010,
+     2248,
+     1790
+    ]
+   },
+   "7.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2267.JPG",
+    "box": [
+     2,
+     181,
+     1404,
+     960
+    ]
+   },
+   "7.3": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2267.JPG",
+    "box": [
+     2,
+     1846,
+     1404,
+     2625
+    ]
+   },
+   "3": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2263.JPG",
+    "box": [
+     199,
+     836,
+     2051,
+     1974
+    ]
+   },
+   "16.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2276.JPG",
+    "box": [
+     2,
+     2,
+     1125,
+     1406
+    ]
+   },
+   "16.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2276.JPG",
+    "box": [
+     1125,
+     1406,
+     2248,
+     2810
+    ]
+   },
+   "2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2262.JPG"
+   },
+   "4": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2264.JPG",
+    "box": [
+     295,
+     370,
+     1954,
+     2444
+    ]
+   },
+   "11.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2271.JPG",
+    "box": [
+     2,
+     2,
+     2248,
+     1500
+    ]
+   },
+   "11.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2271.JPG",
+    "box": [
+     131,
+     1651,
+     2119,
+     2661
+    ]
+   },
+   "8.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2268.JPG",
+    "box": [
+     2,
+     2,
+     1123,
+     1490
+    ]
+   },
+   "8.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2268.JPG",
+    "box": [
+     1127,
+     1324,
+     2248,
+     2810
+    ]
+   },
+   "19": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2279.JPG",
+    "box": [
+     38,
+     48,
+     2211,
+     2762
+    ]
+   },
+   "15.2": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2275.JPG",
+    "box": [
+     1127,
+     2,
+     2248,
+     1408
+    ]
+   },
+   "22": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2282.JPG",
+    "box": [
+     56,
+     70,
+     2193,
+     2742
+    ]
+   },
+   "24": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2284.JPG",
+    "box": [
+     98,
+     123,
+     2151,
+     2687
+    ]
+   },
+   "25.1": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2285.JPG",
+    "box": [
+     2,
+     2,
+     1125,
+     1406
+    ]
+   },
+   "25.3": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2285.JPG",
+    "box": [
+     88,
+     1518,
+     1036,
+     2704
+    ]
+   },
+   "25.4": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2285.JPG",
+    "box": [
+     1127,
+     1406,
+     2248,
+     2810
+    ]
+   },
+   "21": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2281.JPG",
+    "box": [
+     339,
+     424,
+     1910,
+     2388
+    ]
+   },
+   "23": {
+    "src": "web site work - Low Images/hindu weddings/Amrit - Daisy/IMG_2283.JPG",
+    "box": [
+     327,
+     410,
+     1922,
+     2402
+    ]
+   }
+  }
+ },
+ "Wedding-Arshdeep-Tania": {
+  "mood": "Red and gold in soft daylight: an Anand Karaj, happy tears and a twirl under the floral arch.",
+  "cover": "28",
+  "chapters": [
+   {
+    "title": "Getting ready",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The red lehenga hanging in an arched doorway"
+       },
+       {
+        "id": "2",
+        "alt": "The lehenga and dupatta hung on a white wall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "The bride by a tall window"
+       },
+       {
+        "id": "4",
+        "alt": "The bride in her matha patti, looking out of the window"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "Kaleere and red chooda on the bride's wrists"
+       },
+       {
+        "id": "6",
+        "alt": "The bride with her eyes closed"
+       },
+       {
+        "id": "7",
+        "alt": "The bride holding her kaleere"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Anand Karaj",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "21",
+        "alt": "The couple seated before the sangat in the gurdwara hall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The couple standing with hands folded"
+       },
+       {
+        "id": "13",
+        "alt": "The bride seated among the sangat"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "The bride seated on the red carpet, her lehenga spread around her"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The laavan: the groom leads the bride around the Guru Granth Sahib"
+       },
+       {
+        "id": "16",
+        "alt": "Walking the laavan past the sangat"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "18",
+        "alt": "The laavan seen through a soft haze"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "The couple seated before the palki"
+       },
+       {
+        "id": "20",
+        "alt": "The bride wiping away a tear"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "An elder bending to bless the couple"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Family",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "The groom hugging a laughing relative"
+       },
+       {
+        "id": "23",
+        "alt": "Guests greeting the bride"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "38",
+        "alt": "Family rituals with the couple"
+       },
+       {
+        "id": "39",
+        "alt": "Dancing with the couple"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "40",
+        "alt": "The bride resting her head on the groom's shoulder"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "34",
+        "alt": "The bride twirls in her red lehenga under a floral arch as the groom watches"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "Walking out under the floral arches"
+       },
+       {
+        "id": "25",
+        "alt": "The couple side by side, the groom holding his kirpan"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "28",
+        "alt": "The bride leaning on the groom, both smiling"
+       },
+       {
+        "id": "29",
+        "alt": "The couple under the floral arch"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "31",
+        "alt": "The bride smiling down, the groom out of focus in front"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "30",
+        "alt": "The bride seated with her lehenga spread on the ground"
+       },
+       {
+        "id": "32",
+        "alt": "Walking past a wall of flowers"
+       },
+       {
+        "id": "33",
+        "alt": "The couple under a white arch"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "35",
+        "alt": "The couple in a misty floral archway"
+       },
+       {
+        "id": "36",
+        "alt": "The bride framed in an arched window"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "37",
+        "alt": "The groom hugging the bride, her eyes closed"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0305.JPEG"
+   },
+   "2": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0306.JPEG"
+   },
+   "3": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0307.JPEG"
+   },
+   "4": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0308.JPEG"
+   },
+   "5": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0309.JPEG"
+   },
+   "6": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0310.JPEG"
+   },
+   "7": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0312.JPEG"
+   },
+   "21": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0327.JPEG"
+   },
+   "10": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0315.JPEG"
+   },
+   "13": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0317.JPEG"
+   },
+   "8": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0313.JPEG"
+   },
+   "15": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0319.JPEG"
+   },
+   "16": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0321.JPEG"
+   },
+   "18": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0322.JPEG"
+   },
+   "19": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0323.JPEG"
+   },
+   "20": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0324.JPEG"
+   },
+   "14": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0318.JPEG"
+   },
+   "22": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0328.JPEG"
+   },
+   "23": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0329.JPEG"
+   },
+   "38": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0357.JPEG"
+   },
+   "39": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0358.JPEG"
+   },
+   "40": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0360.JPEG"
+   },
+   "34": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0345.JPEG"
+   },
+   "24": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0330.JPEG"
+   },
+   "25": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0331.JPEG"
+   },
+   "28": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0334.JPEG"
+   },
+   "29": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0335.JPEG"
+   },
+   "31": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0338.JPEG"
+   },
+   "30": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0336.JPEG"
+   },
+   "32": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0342.JPEG"
+   },
+   "33": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0344.JPEG"
+   },
+   "35": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0346.JPEG"
+   },
+   "36": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0347.JPEG"
+   },
+   "37": {
+    "src": "web site work - Low Images/sikh weddings/Arshdeep - Tania/IMG_0356.JPEG"
+   }
+  }
+ },
+ "Pre-Wedding-Harman-Jagwinder": {
+  "mood": "Winter mist, soft gold light and a white drape among the trees.",
+  "cover": "9",
+  "chapters": [
+   {
+    "title": "Morning mist",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "The couple small in a misty clearing"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "Walking towards the camera through the mist"
+       },
+       {
+        "id": "2",
+        "alt": "Laughing together in the haze"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "The couple among bare trees in soft light"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "Sitting together on the ground under the trees"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The white drape",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "A white drape hung between the trees"
+       },
+       {
+        "id": "7",
+        "alt": "The couple beside the white drape"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "Close together beside the drape"
+       },
+       {
+        "id": "9",
+        "alt": "He holds her from behind"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "Seen low across the forest floor"
+       },
+       {
+        "id": "11",
+        "alt": "He stands in front as she waits by the drape"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "5": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00609.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00588.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00583.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00607.jpg"
+   },
+   "1": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00538.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00620.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00629.jpg"
+   },
+   "8": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00653.jpg"
+   },
+   "9": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00656.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00674.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/pre weddings/Harman - Jagwinder/GWC00698.jpg"
+   }
+  }
+ },
+ "Wedding-Jatin-Shailja": {
+  "mood": "A haldi in turmeric yellow, a sparkler entrance on a motorbike and a red-and-gold wedding night.",
+  "cover": "30",
+  "chapters": [
+   {
+    "title": "Haldi",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "20",
+        "alt": "The groom laughing as friends cover him in haldi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "Friends in yellow around the groom"
+       },
+       {
+        "id": "15",
+        "alt": "The groom in sunglasses at the haldi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "17",
+        "alt": "Haldi rubbed into the groom's face"
+       },
+       {
+        "id": "21",
+        "alt": "Water poured over the groom"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "23",
+        "alt": "The bride, hair wet, at the haldi"
+       },
+       {
+        "id": "24",
+        "alt": "The couple sharing a drink at the haldi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The bride and her friends",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The bride laughing with her bridesmaids"
+       },
+       {
+        "id": "3",
+        "alt": "The bride by a wall of blue plates"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "The bride in a red room by the window"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The engagement night",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The groom rides in on a motorbike through sparklers"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The groom on the motorbike with the bride behind him"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "Exchanging rings on stage between sparklers"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "11",
+        "alt": "The couple showing their rings"
+       },
+       {
+        "id": "12",
+        "alt": "The couple backlit by stage lights"
+       },
+       {
+        "id": "13",
+        "alt": "The couple in front of a wall of flowers"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The wedding",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "25",
+        "alt": "The couple under a floral arch in a chandelier-lit hall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "32",
+        "alt": "The bride dancing in with her friends"
+       },
+       {
+        "id": "34",
+        "alt": "The bride laughing with friends on the dance floor"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "26",
+        "alt": "The couple in red under a floral arch"
+       },
+       {
+        "id": "27",
+        "alt": "The couple on a stage of flowers"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "28",
+        "alt": "The couple seated on the wedding stage"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "36",
+        "alt": "Family at the wedding ceremony"
+       },
+       {
+        "id": "37",
+        "alt": "The groom smiling at the bride during the ceremony"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "30",
+        "alt": "The couple forehead to forehead in red and gold"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "20": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00226.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00124.jpg"
+   },
+   "15": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00137.jpg"
+   },
+   "17": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00191.jpg"
+   },
+   "21": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00246.jpg"
+   },
+   "23": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00275.jpg"
+   },
+   "24": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP00290.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4005.JPG"
+   },
+   "3": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4023.JPG"
+   },
+   "5": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4091.JPG"
+   },
+   "6": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4186.JPG"
+   },
+   "7": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4189.JPG"
+   },
+   "8": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4239.JPG"
+   },
+   "11": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4282.JPG"
+   },
+   "12": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4546.JPG"
+   },
+   "13": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/DSC_4561.JPG"
+   },
+   "25": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01347.jpg"
+   },
+   "32": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01494.jpg"
+   },
+   "34": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01542.jpg"
+   },
+   "26": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01350.jpg"
+   },
+   "27": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01383.jpg"
+   },
+   "28": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01402.jpg"
+   },
+   "36": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP07368.JPG"
+   },
+   "37": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP07378.JPG"
+   },
+   "30": {
+    "src": "web site work - Low Images/hindu weddings/Jatin - Shailja/SHP01441.jpg"
+   }
+  }
+ },
+ "Ring-Ceremony-Seerat-Manik": {
+  "mood": "Phulkari pink, family laughter and a curtain of warm fairy lights.",
+  "cover": "22",
+  "chapters": [
+   {
+    "title": "Arriving",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The groom in a maroon velvet sherwani on the stairs"
+       },
+       {
+        "id": "3",
+        "alt": "The bride walking in on a family member's arm"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The groom by a curtain of leaves, in black and white"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The ceremony",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The couple laughing under pink phulkari dupattas"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "A pink dupatta placed over the bride's head"
+       },
+       {
+        "id": "9",
+        "alt": "Elders blessing the couple"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "Family gathered round the bride"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "The bride laughing in her pink dupatta"
+       },
+       {
+        "id": "11",
+        "alt": "The couple with family"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The couple laughing with relatives"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The rings",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "Two rings held up between the couple"
+       },
+       {
+        "id": "21",
+        "alt": "The groom kissing the bride's forehead"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "A ring slipped onto the bride's finger"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Family and friends",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "The couple against a dark green wall"
+       },
+       {
+        "id": "14",
+        "alt": "The couple seated together"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "Laughing with friends"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "26",
+        "alt": "The couple face to face under a curtain of warm lights"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "29",
+        "alt": "The bride twirls under the lights as the groom watches"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "32",
+        "alt": "Close together under the lights"
+       },
+       {
+        "id": "36",
+        "alt": "Almost a kiss"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "35",
+        "alt": "A playful dip under the lights"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "37",
+        "alt": "Hand in hand, walking apart"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "25",
+        "alt": "The couple on a staircase seen from above"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The bride",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "38",
+        "alt": "The bride standing under the fairy lights"
+       },
+       {
+        "id": "39",
+        "alt": "The bride swirling her ivory skirt"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "40",
+        "alt": "The bride looking down among the lights"
+       },
+       {
+        "id": "43",
+        "alt": "The bride touching her earring"
+       },
+       {
+        "id": "45",
+        "alt": "The bride behind a blur of orange"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "41",
+        "alt": "The bride drawing back a curtain of leaves"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "44",
+        "alt": "The bride with her hands together, in black and white"
+       },
+       {
+        "id": "46",
+        "alt": "Sequins and hands, in black and white"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00253.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00435 copy.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00267.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00721.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00643.jpg"
+   },
+   "9": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00806 copy.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00684.jpg"
+   },
+   "8": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00776 copy.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00864.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP00830.jpg"
+   },
+   "22": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01116.jpg"
+   },
+   "21": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01109 copy.jpg"
+   },
+   "24": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01127.jpg"
+   },
+   "12": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01033.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01043 copy.jpg"
+   },
+   "19": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01083 copy.jpg"
+   },
+   "26": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01288 copy.jpg"
+   },
+   "29": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01338 copy.jpg"
+   },
+   "32": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01387 copy.jpg"
+   },
+   "36": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01466 copy.jpg"
+   },
+   "35": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01443.jpg"
+   },
+   "37": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01509.jpg"
+   },
+   "25": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01145 copy 2.jpg"
+   },
+   "38": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01539 copy.jpg"
+   },
+   "39": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01547 copy.jpg"
+   },
+   "40": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01554 copy.jpg"
+   },
+   "43": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01620 copy.jpg"
+   },
+   "45": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01648 copy.jpg"
+   },
+   "41": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01595 copy.jpg"
+   },
+   "44": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01631 copy.jpg"
+   },
+   "46": {
+    "src": "web site work - Low Images/ring ceremany/Seerat - Manik/SHP01667 copy.jpg"
+   }
+  }
+ },
+ "Wedding-Navjot-Karamjeet": {
+  "mood": "Winter haze and red brick, an Anand Karaj in white light, and a groom alone in the wheat fields.",
+  "cover": "22",
+  "chapters": [
+   {
+    "title": "The bride",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The bride in red against a brick wall"
+       },
+       {
+        "id": "3",
+        "alt": "The bride looking back over her shoulder"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The bride in profile under her dupatta"
+       },
+       {
+        "id": "5",
+        "alt": "The bride with her hands folded"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The bride walking along a brick wall"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "35",
+        "alt": "The bride with her friends"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The groom",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "37",
+        "alt": "The groom beside a tractor in the morning haze"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "38",
+        "alt": "The groom holding his kirpan by the tractor"
+       },
+       {
+        "id": "40",
+        "alt": "The groom small in a green field"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "41",
+        "alt": "The groom's kirpan and feet in the grass"
+       }
+      ]
+     },
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "43",
+        "alt": "The groom standing alone in an open field under a pale sky"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Anand Karaj",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The bride bowing before the sangat"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "The groom arriving with family"
+       },
+       {
+        "id": "9",
+        "alt": "The couple seated before the sangat"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The bride with folded hands beside the groom"
+       },
+       {
+        "id": "17",
+        "alt": "The couple seated before the khanda"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "11",
+        "alt": "The laavan: the groom leads the bride"
+       },
+       {
+        "id": "12",
+        "alt": "Walking around the Guru Granth Sahib"
+       },
+       {
+        "id": "13",
+        "alt": "The laavan in the bright hall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "The laavan under the ceiling lights"
+       },
+       {
+        "id": "46",
+        "alt": "An elder blessing the couple"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "The couple on a tree-lined lane"
+       },
+       {
+        "id": "21",
+        "alt": "The groom smiling, the bride behind him"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "The bride cheek to cheek with the groom"
+       },
+       {
+        "id": "25",
+        "alt": "The bride looking back at the groom"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "26",
+        "alt": "The bride close in front of the groom"
+       },
+       {
+        "id": "27",
+        "alt": "The bride laughing, her kaleere swinging"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "29",
+        "alt": "A kiss on the lane"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "32",
+        "alt": "Walking and laughing together"
+       },
+       {
+        "id": "33",
+        "alt": "The bride twirls on the lane"
+       },
+       {
+        "id": "34",
+        "alt": "Dancing on the lane"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "Hands held over the hilt of the kirpan"
+       },
+       {
+        "id": "23",
+        "alt": "Walking away down the lane"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC07848.JPG"
+   },
+   "3": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC07865.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC07862.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC07928.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC07932.jpg"
+   },
+   "35": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08825.jpg"
+   },
+   "37": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC04912.JPG"
+   },
+   "38": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC04934.JPG"
+   },
+   "40": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC04998.JPG"
+   },
+   "41": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC05001.JPG"
+   },
+   "43": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC05051.JPG"
+   },
+   "15": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08155.JPG"
+   },
+   "8": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08033.JPG"
+   },
+   "9": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08105.JPG"
+   },
+   "10": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08118.JPG"
+   },
+   "17": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08189.JPG"
+   },
+   "11": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08124.JPG"
+   },
+   "12": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08132.JPG"
+   },
+   "13": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08141.JPG"
+   },
+   "14": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08146.JPG"
+   },
+   "46": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/GWC05566.JPG"
+   },
+   "19": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08568.jpg"
+   },
+   "21": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08587.jpg"
+   },
+   "22": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08616.jpg"
+   },
+   "25": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08646.jpg"
+   },
+   "26": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08650.jpg"
+   },
+   "27": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08652.jpg"
+   },
+   "29": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08720.jpg"
+   },
+   "32": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08761.JPG"
+   },
+   "33": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08776.JPG"
+   },
+   "34": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08796.JPG"
+   },
+   "24": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08642.jpg"
+   },
+   "23": {
+    "src": "web site work - Low Images/sikh weddings/Navjot - Karamjeet/DSC08631.jpg"
+   }
+  }
+ },
+ "Pre-Wedding-Maninder-Gurinder": {
+  "mood": "Red on grey concrete, an underground walk, and a football game among the pines.",
+  "cover": "11",
+  "chapters": [
+   {
+    "title": "On the steps",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The couple sitting on long concrete steps"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "Walking down the steps together"
+       },
+       {
+        "id": "3",
+        "alt": "White trainers on grey steps"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "Laughing together on the steps"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "A hug in sunglasses"
+       },
+       {
+        "id": "11",
+        "alt": "Laughing on the steps"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "A close embrace on the steps"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "18",
+        "alt": "The couple at the foot of a long narrow staircase"
+       },
+       {
+        "id": "2",
+        "alt": "Small figures on a sweep of stairs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Concrete and light",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "16",
+        "alt": "Against a concrete wall in a shaft of light"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "17",
+        "alt": "A railing in front, the couple far behind"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "The couple tiny beneath a glass skylight"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "Standing in an underground hall"
+       },
+       {
+        "id": "20",
+        "alt": "A hug in the underpass"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "A shadowy pose by the window"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In the pines",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "25",
+        "alt": "Kicking a football among the pines"
+       },
+       {
+        "id": "26",
+        "alt": "Playing football on the needles"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "27",
+        "alt": "Sitting back to back with the ball"
+       },
+       {
+        "id": "28",
+        "alt": "Throwing the ball high"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "29",
+        "alt": "Holding the ball together"
+       },
+       {
+        "id": "30",
+        "alt": "A kiss among the pines"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "6": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00117.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00097.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00085.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00128.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00090.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00157.jpg"
+   },
+   "12": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00182.jpg"
+   },
+   "18": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00256.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00081.jpg"
+   },
+   "16": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00239.jpg"
+   },
+   "17": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00244.jpg"
+   },
+   "22": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00280.jpg"
+   },
+   "19": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00262.jpg"
+   },
+   "20": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00266.jpg"
+   },
+   "24": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00298.jpg"
+   },
+   "25": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00560.jpg"
+   },
+   "26": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00563.jpg"
+   },
+   "27": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00609.jpg"
+   },
+   "28": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00651.jpg"
+   },
+   "29": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00664.jpg"
+   },
+   "30": {
+    "src": "web site work - Low Images/pre weddings/Maninder - Gurinder/SHP00703.jpg"
+   }
+  }
+ },
+ "Wedding-Sid-Jassu": {
+  "mood": "A staircase entrance, a canopy of flowers, pheras by firelight and a corridor of red light.",
+  "cover": "10",
+  "chapters": [
+   {
+    "title": "The entrance",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The bride coming down a curved staircase"
+       },
+       {
+        "id": "3",
+        "alt": "The bride under a canopy of flowers"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "The bride and groom meet, laughing"
+       },
+       {
+        "id": "5",
+        "alt": "Dancing together as guests cheer"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The couple face to face, holding hands"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "On stage",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The couple on a stage of pink flowers"
+       },
+       {
+        "id": "12",
+        "alt": "Walking past the floral wall"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The pheras",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "The pheras around the sacred fire"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "13",
+        "alt": "Walking around the fire"
+       },
+       {
+        "id": "16",
+        "alt": "A blessing at the end of the ceremony"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The couple seated at the mandap behind flowers"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "The couple in a corridor of red light"
+       },
+       {
+        "id": "11",
+        "alt": "Laughing together in the corridor"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The bride holding the groom's face, both laughing"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP04823-scaled.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP04921-scaled.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP04929-scaled.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP04932-scaled.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP04935-scaled.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05239-683x1024.jpg"
+   },
+   "12": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05366-scaled.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05651-scaled.jpg"
+   },
+   "13": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05612-scaled.jpg"
+   },
+   "16": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05674-scaled.jpg"
+   },
+   "15": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05665-scaled.jpg"
+   },
+   "8": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05277-scaled.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05332-scaled.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/hindu weddings/Sid - Jassu/SHP05292-scaled.jpg"
+   }
+  }
+ },
+ "Ring-Ceremony-Jaineet-Manharsh": {
+  "mood": "Mint and coral in soft window light, and a ring ceremony among close family.",
+  "cover": "18",
+  "chapters": [
+   {
+    "title": "Getting ready",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The bride on a balcony above the city"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "Mehndi and bangles on the bride's hands"
+       },
+       {
+        "id": "6",
+        "alt": "The bride in mint and coral under a slatted ceiling"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "The bride in soft window light"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The bride framed by curtains"
+       },
+       {
+        "id": "5",
+        "alt": "The bride by the window"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The bride alone in a quiet corner"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The ceremony",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "9",
+        "alt": "An elder blessing the groom"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "Family with the bride and the gifts"
+       },
+       {
+        "id": "8",
+        "alt": "The groom looking at the bride"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "The groom slips the ring on"
+       },
+       {
+        "id": "13",
+        "alt": "The bride places the ring"
+       },
+       {
+        "id": "14",
+        "alt": "Showing off the rings"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "11",
+        "alt": "A card with the couple's names"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The couple in a room of gold leaves"
+       },
+       {
+        "id": "18",
+        "alt": "The bride leaning on the groom"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "The couple among plants on the terrace"
+       },
+       {
+        "id": "21",
+        "alt": "Laughing on the balcony"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "22",
+        "alt": "Seated together by the curtain"
+       },
+       {
+        "id": "16",
+        "alt": "Standing side by side"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05345.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05638.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05661.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05637.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05353.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05647.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05673.jpg"
+   },
+   "9": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05788.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05873.jpg"
+   },
+   "8": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05778.jpg"
+   },
+   "12": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05968.jpg"
+   },
+   "13": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05982.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05999.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC05951.jpg"
+   },
+   "15": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06202.jpg"
+   },
+   "18": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06235.jpg"
+   },
+   "19": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06304.jpg"
+   },
+   "21": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06333.jpg"
+   },
+   "22": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06364.jpg"
+   },
+   "16": {
+    "src": "web site work - Low Images/ring ceremany/Jaineet - Manharsh/GWC06209.jpg"
+   }
+  }
+ },
+ "Wedding-Vishakha-Mandeep": {
+  "mood": "Blush pink and coral: an Anand Karaj, then palms, a pool and a garden path.",
+  "cover": "12",
+  "chapters": [
+   {
+    "title": "The bride",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The bride seated in blush pink"
+       },
+       {
+        "id": "8.2",
+        "alt": "The bride looking down at her hands"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8.1",
+        "alt": "The bride on a chair by the curtains"
+       },
+       {
+        "id": "10",
+        "alt": "The bride with her girls"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The Anand Karaj",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The sangat seated in the gurdwara hall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The couple standing with hands folded"
+       },
+       {
+        "id": "4.1",
+        "alt": "Family with the couple during the ceremony"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "The couple seated among family"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "5.1",
+        "alt": "The laavan"
+       },
+       {
+        "id": "5.2",
+        "alt": "The groom leads the bride around"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "4.2",
+        "alt": "The bride wiping a tear"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In the garden",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The couple among palm trees"
+       },
+       {
+        "id": "11",
+        "alt": "Walking apart under the palms"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "Forehead to forehead"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "13",
+        "alt": "The couple among the plants"
+       },
+       {
+        "id": "16",
+        "alt": "Walking hand in hand across the lawn"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "17.1",
+        "alt": "The groom in a pink turban"
+       },
+       {
+        "id": "17.2",
+        "alt": "The bride in pink with her kaleere"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "17.3",
+        "alt": "The bride on a garden path"
+       },
+       {
+        "id": "17.4",
+        "alt": "The groom at a white doorway"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "Sitting together by the pool"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "15.1",
+        "alt": "Under a pergola by the pool"
+       },
+       {
+        "id": "15.2",
+        "alt": "Close together by the pool"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "18.1",
+        "alt": "Coming down white steps together"
+       },
+       {
+        "id": "18.2",
+        "alt": "On the steps among the plants"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "7": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/15.jpg",
+    "box": [
+     44,
+     52,
+     2205,
+     2760
+    ]
+   },
+   "8.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/16.jpg",
+    "box": [
+     1129,
+     1079,
+     2069,
+     2585
+    ]
+   },
+   "8.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/16.jpg",
+    "box": [
+     181,
+     231,
+     1123,
+     1737
+    ]
+   },
+   "10": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/18.jpg",
+    "box": [
+     56,
+     68,
+     2197,
+     2746
+    ]
+   },
+   "6": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/14.jpg",
+    "box": [
+     195,
+     884,
+     2055,
+     1928
+    ]
+   },
+   "2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/10.jpg",
+    "box": [
+     356,
+     253,
+     1892,
+     2559
+    ]
+   },
+   "4.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/12.jpg",
+    "box": [
+     2,
+     44,
+     1121,
+     1701
+    ]
+   },
+   "3": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/11.jpg",
+    "box": [
+     183,
+     777,
+     2067,
+     2035
+    ]
+   },
+   "5.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/13.jpg",
+    "box": [
+     635,
+     82,
+     1615,
+     1382
+    ]
+   },
+   "5.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/13.jpg",
+    "box": [
+     635,
+     1408,
+     1615,
+     2710
+    ]
+   },
+   "4.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/12.jpg",
+    "box": [
+     1125,
+     1115,
+     2248,
+     2774
+    ]
+   },
+   "1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/1.jpg",
+    "box": [
+     36,
+     44,
+     2213,
+     2766
+    ]
+   },
+   "11": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/2.jpg",
+    "box": [
+     173,
+     217,
+     2077,
+     2595
+    ]
+   },
+   "12": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/3.jpg",
+    "box": [
+     46,
+     58,
+     2203,
+     2754
+    ]
+   },
+   "13": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/4.jpg",
+    "box": [
+     295,
+     370,
+     1954,
+     2442
+    ]
+   },
+   "16": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/7.jpg",
+    "box": [
+     30,
+     38,
+     2219,
+     2774
+    ]
+   },
+   "17.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/8.jpg",
+    "box": [
+     44,
+     56,
+     1113,
+     1390
+    ]
+   },
+   "17.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/8.jpg",
+    "box": [
+     1141,
+     56,
+     2209,
+     1390
+    ]
+   },
+   "17.3": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/8.jpg",
+    "box": [
+     44,
+     1420,
+     1113,
+     2756
+    ]
+   },
+   "17.4": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/8.jpg",
+    "box": [
+     1141,
+     1420,
+     2209,
+     2756
+    ]
+   },
+   "14": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/5.jpg",
+    "box": [
+     215,
+     872,
+     2037,
+     1940
+    ]
+   },
+   "15.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/6.jpg",
+    "box": [
+     2,
+     100,
+     1125,
+     1603
+    ]
+   },
+   "15.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/6.jpg",
+    "box": [
+     1129,
+     1211,
+     2248,
+     2714
+    ]
+   },
+   "18.1": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/9.jpg",
+    "box": [
+     98,
+     637,
+     1123,
+     2175
+    ]
+   },
+   "18.2": {
+    "src": "web site work - Low Images/sikh weddings/Vishakha - Mandeep/9.jpg",
+    "box": [
+     1131,
+     637,
+     2155,
+     2175
+    ]
+   }
+  }
+ },
+ "Pre-Wedding-Harman-Minakshi": {
+  "mood": "A misty lake with a heart-shaped shore, a blue wall in town and a forest path.",
+  "cover": "6",
+  "chapters": [
+   {
+    "title": "By the lake",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "The couple small beside a heart-shaped shore of a misty lake"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "A kiss on the shore, boats behind"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The couple in a blue boat"
+       },
+       {
+        "id": "7",
+        "alt": "Close together behind a stem of grass"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "On the curve of the shore"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The couple on a ridge above the water"
+       },
+       {
+        "id": "2",
+        "alt": "The lake and its hills"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The blue wall",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "Cheek to cheek against a blue painted wall"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "11",
+        "alt": "Laughing by the blue wall"
+       },
+       {
+        "id": "12",
+        "alt": "A kiss, a can of soda in hand"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The forest path",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "13",
+        "alt": "Walking away down a forest path"
+       },
+       {
+        "id": "14",
+        "alt": "A kiss on the forehead"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "A kiss on her shoulder"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "16",
+        "alt": "In a red turban by a stone wall"
+       },
+       {
+        "id": "17",
+        "alt": "Laughing over a chessboard"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "4": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04114.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP03992.jpg"
+   },
+   "6": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04224.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04247.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04120.jpg"
+   },
+   "1": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP03946.jpg"
+   },
+   "2": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP03951.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04279.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04284.jpg"
+   },
+   "12": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04307.jpg"
+   },
+   "13": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04368.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04378.jpg"
+   },
+   "15": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04473.jpg"
+   },
+   "16": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04680.jpg"
+   },
+   "17": {
+    "src": "web site work - Low Images/pre weddings/Harman - Minakshi/SHP04697.jpg"
+   }
+  }
+ },
+ "Wedding-Neelanja-Ankit": {
+  "mood": "Marigold mehndi, a haldi of falling petals and a deep red wedding night.",
+  "cover": "6",
+  "chapters": [
+   {
+    "title": "Mehndi",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "21",
+        "alt": "Hands covered in mehndi forming a circle around the bride"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "11.4",
+        "alt": "The bride smiling in green and gold"
+       },
+       {
+        "id": "1",
+        "alt": "The bride showing her mehndi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7.1",
+        "alt": "Mehndi on the bride's feet"
+       },
+       {
+        "id": "7.2",
+        "alt": "Mehndi on the bride's hands"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "23",
+        "alt": "Friends holding up their mehndi around the bride"
+       },
+       {
+        "id": "11.2",
+        "alt": "Friends laughing together"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The bride with her friends at the mehndi"
+       },
+       {
+        "id": "11.3",
+        "alt": "A hug at the mehndi"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "11.1",
+        "alt": "The bride seated before a wall of marigolds"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Haldi",
+    "blocks": [
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The bride laughing under falling petals"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "The bride in yellow, arms out, at the haldi"
+       },
+       {
+        "id": "18",
+        "alt": "The bride hugging an elder in yellow"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4.1",
+        "alt": "Family gathered at the haldi"
+       },
+       {
+        "id": "4.2",
+        "alt": "Haldi with the whole family"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The engagement",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19.1",
+        "alt": "The groom on one knee with the ring"
+       },
+       {
+        "id": "19.2",
+        "alt": "The bride slipping on his ring"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "8.1",
+        "alt": "The couple in a dark suit and a pink lehenga"
+       },
+       {
+        "id": "8.2",
+        "alt": "Sitting close together"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "The couple close together, softly lit"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "19.4",
+        "alt": "The couple with family"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The wedding",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "22.1",
+        "alt": "The bride with family before the ceremony"
+       },
+       {
+        "id": "22.2",
+        "alt": "The bride seated with family"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "13",
+        "alt": "The bride seated in deep red"
+       },
+       {
+        "id": "17",
+        "alt": "The bride in her red lehenga"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "20",
+        "alt": "The hem of the red lehenga in the dark"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The couple in white and red"
+       },
+       {
+        "id": "25",
+        "alt": "Hand in hand in the garden at night"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "24.2",
+        "alt": "The couple on stage between sparklers"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "5.1",
+        "alt": "The couple in the garden at night"
+       },
+       {
+        "id": "5.2",
+        "alt": "The groom leads the bride by the hand"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "21": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/5.JPEG",
+    "box": [
+     307,
+     860,
+     1942,
+     1950
+    ]
+   },
+   "11.4": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 2.JPEG",
+    "box": [
+     1123,
+     1402,
+     2248,
+     2810
+    ]
+   },
+   "1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/1 2.JPEG",
+    "box": [
+     32,
+     40,
+     2217,
+     2772
+    ]
+   },
+   "7.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/2 2.JPEG",
+    "box": [
+     114,
+     145,
+     2133,
+     1392
+    ]
+   },
+   "7.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/2 2.JPEG",
+    "box": [
+     116,
+     1420,
+     2135,
+     2669
+    ]
+   },
+   "23": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/6.JPEG",
+    "box": [
+     430,
+     364,
+     1820,
+     2446
+    ]
+   },
+   "11.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 2.JPEG",
+    "box": [
+     1123,
+     2,
+     2248,
+     1398
+    ]
+   },
+   "15": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/4 2.JPEG"
+   },
+   "11.3": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 2.JPEG",
+    "box": [
+     2,
+     1402,
+     1119,
+     2810
+    ]
+   },
+   "11.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 2.JPEG",
+    "box": [
+     2,
+     2,
+     1119,
+     1398
+    ]
+   },
+   "10": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/2.JPEG",
+    "box": [
+     54,
+     68,
+     2195,
+     2744
+    ]
+   },
+   "14": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3.JPEG",
+    "box": [
+     418,
+     343,
+     1832,
+     2469
+    ]
+   },
+   "18": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/4.JPEG"
+   },
+   "4.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/1.JPEG",
+    "box": [
+     64,
+     78,
+     2187,
+     1390
+    ]
+   },
+   "4.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/1.JPEG",
+    "box": [
+     64,
+     1424,
+     2187,
+     2734
+    ]
+   },
+   "19.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/5 2.JPEG",
+    "box": [
+     2,
+     2,
+     1125,
+     1404
+    ]
+   },
+   "19.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/5 2.JPEG",
+    "box": [
+     1129,
+     2,
+     2248,
+     1406
+    ]
+   },
+   "8.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/2 3.JPEG",
+    "box": [
+     50,
+     609,
+     1113,
+     2203
+    ]
+   },
+   "8.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/2 3.JPEG",
+    "box": [
+     1137,
+     607,
+     2199,
+     2203
+    ]
+   },
+   "12": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 3.JPEG",
+    "box": [
+     225,
+     807,
+     2025,
+     2005
+    ]
+   },
+   "19.4": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/5 2.JPEG",
+    "box": [
+     1127,
+     1410,
+     2248,
+     2810
+    ]
+   },
+   "22.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/6 2.JPEG",
+    "box": [
+     96,
+     649,
+     1089,
+     2169
+    ]
+   },
+   "22.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/6 2.JPEG",
+    "box": [
+     1115,
+     643,
+     2157,
+     2169
+    ]
+   },
+   "13": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/3 4.JPEG"
+   },
+   "17": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/4 4.JPEG"
+   },
+   "20": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/5 3.JPEG",
+    "box": [
+     62,
+     1886,
+     2248,
+     2810
+    ]
+   },
+   "6": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/11.JPEG"
+   },
+   "25": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/9.JPEG",
+    "box": [
+     428,
+     360,
+     1822,
+     2452
+    ]
+   },
+   "24.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/7.JPEG",
+    "box": [
+     2,
+     928,
+     2248,
+     1866
+    ]
+   },
+   "5.1": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/10.JPEG",
+    "box": [
+     2,
+     2,
+     2248,
+     1378
+    ]
+   },
+   "5.2": {
+    "src": "web site work - Low Images/hindu weddings/Neelanja - Ankit/10.JPEG",
+    "box": [
+     50,
+     1434,
+     2199,
+     2756
+    ]
+   }
+  }
+ },
+ "Ring-Ceremony-Rahul-Simran": {
+  "mood": "Blush pink on a white terrace, with black and white in between.",
+  "cover": "1",
+  "chapters": [
+   {
+    "title": "",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The couple forehead to forehead in blush pink"
+       },
+       {
+        "id": "3",
+        "alt": "The bride smiling down as he holds her hand"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2.1",
+        "alt": "The couple standing on a white terrace"
+       },
+       {
+        "id": "2.4",
+        "alt": "Walking and laughing on the terrace"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "An embrace on the terrace, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4.2",
+        "alt": "Foreheads touching"
+       },
+       {
+        "id": "4.3",
+        "alt": "The bride laughing beside the groom"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2.2",
+        "alt": "The bride resting on his chest, in black and white"
+       },
+       {
+        "id": "2.3",
+        "alt": "A kiss on the forehead, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "4.1",
+        "alt": "Close together, in black and white"
+       },
+       {
+        "id": "4.4",
+        "alt": "Cheek to cheek, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "Hands held: mehndi, red bangles and a watch"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/1.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/3.jpg"
+   },
+   "2.1": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/2.jpg",
+    "box": [
+     2,
+     2,
+     2998,
+     3748
+    ]
+   },
+   "2.4": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/2.jpg",
+    "box": [
+     3002,
+     3752,
+     5998,
+     7498
+    ]
+   },
+   "5": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/5.jpg"
+   },
+   "4.2": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/4.jpg",
+    "box": [
+     3002,
+     2,
+     5998,
+     3748
+    ]
+   },
+   "4.3": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/4.jpg",
+    "box": [
+     2,
+     3752,
+     2998,
+     7498
+    ]
+   },
+   "2.2": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/2.jpg",
+    "box": [
+     3002,
+     2,
+     5998,
+     3748
+    ]
+   },
+   "2.3": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/2.jpg",
+    "box": [
+     2,
+     3752,
+     2998,
+     7498
+    ]
+   },
+   "4.1": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/4.jpg",
+    "box": [
+     2,
+     2,
+     2998,
+     3748
+    ]
+   },
+   "4.4": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/4.jpg",
+    "box": [
+     3002,
+     3752,
+     5998,
+     7498
+    ]
+   },
+   "6": {
+    "src": "web site work - Low Images/ring ceremany/Rahul - Simran/6.jpg"
+   }
+  }
+ },
+ "Wedding-Kanav-Shruti": {
+  "mood": "A proposal on the dance floor, marigold mehndi and a wedding in maroon and gold.",
+  "cover": "58",
+  "chapters": [
+   {
+    "title": "The engagement",
+    "blocks": [
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The couple in shadow, lit from the side"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "The groom on one knee with the ring"
+       },
+       {
+        "id": "9",
+        "alt": "The bride kneels to return the favour"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "Laughing together on the sofa"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The couple laughing on stage"
+       },
+       {
+        "id": "2",
+        "alt": "A playful dance on stage"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "11",
+        "alt": "The rings on their hands"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The groom dancing on a lit floor"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "17",
+        "alt": "The bride laughing on the dance floor"
+       },
+       {
+        "id": "18",
+        "alt": "The groom on one knee on the dance floor"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "20",
+        "alt": "Friends crowding round the couple"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Mehndi",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "35",
+        "alt": "The bride laughing as two artists apply her mehndi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "34",
+        "alt": "The bride under a Dulhaniya sign"
+       },
+       {
+        "id": "42",
+        "alt": "Mehndi and marigolds"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "27",
+        "alt": "The bride in flower jewellery, laughing"
+       },
+       {
+        "id": "43",
+        "alt": "The bride admiring her mehndi"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "36",
+        "alt": "Laughing through the mehndi"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "37",
+        "alt": "Family kissing the bride"
+       },
+       {
+        "id": "41",
+        "alt": "A hug from behind"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "44",
+        "alt": "The bride laughing on stage"
+       },
+       {
+        "id": "22",
+        "alt": "A big hug at the mehndi"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The wedding",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "40",
+        "alt": "Family fixing the bride's dupatta"
+       },
+       {
+        "id": "46",
+        "alt": "The bride's friends having fun"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "49",
+        "alt": "The bride with her friends under a field of lights"
+       }
+      ]
+     },
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "55",
+        "alt": "The couple in a hall of gold and maroon"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "57",
+        "alt": "The couple in an ornate room"
+       },
+       {
+        "id": "58",
+        "alt": "A kiss in a corridor of flowers and mirrors"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "52",
+        "alt": "The couple beside a neon sign"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "53",
+        "alt": "Close together by the neon sign"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "59",
+        "alt": "The couple small in the grand hall"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "61",
+        "alt": "Walking through the ornate room"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05207.JPG"
+   },
+   "5": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05350.JPG"
+   },
+   "9": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05372.JPG"
+   },
+   "4": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05331.JPG"
+   },
+   "10": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05386.JPG"
+   },
+   "2": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05209.JPG"
+   },
+   "11": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05392.JPG"
+   },
+   "15": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP05961.JPG"
+   },
+   "17": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP06032.JPG"
+   },
+   "18": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP06101.JPG"
+   },
+   "20": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP06316.JPG"
+   },
+   "35": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07537.jpg"
+   },
+   "34": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07523.jpg"
+   },
+   "42": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07869.jpg"
+   },
+   "27": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07208.jpg"
+   },
+   "43": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07878.jpg"
+   },
+   "36": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07633.jpg"
+   },
+   "37": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07743.jpg"
+   },
+   "41": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07860.jpg"
+   },
+   "44": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07903 copy.jpg"
+   },
+   "22": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP06903.jpg"
+   },
+   "40": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07765 copy 2.JPG"
+   },
+   "46": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP07985.jpg"
+   },
+   "49": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP08341.jpg"
+   },
+   "55": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09274 copy.jpg"
+   },
+   "57": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09288.jpg"
+   },
+   "58": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09294.jpg"
+   },
+   "52": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09234.jpg"
+   },
+   "53": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09240.jpg"
+   },
+   "59": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09310.jpg"
+   },
+   "61": {
+    "src": "web site work - Low Images/hindu weddings/Kanav - Shruti/SHP09327.jpg"
+   }
+  }
+ },
+ "Pre-Wedding-Vishakha-Jagdeep": {
+  "mood": "Six looks in one day: white columns and blue smoke, a picket fence, a game of pool and a village at sunset.",
+  "cover": "14",
+  "chapters": [
+   {
+    "title": "White columns",
+    "blocks": [
+     {
+      "kind": "wide",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The couple inside a white colonnade under a blue sky"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "Standing between the columns"
+       },
+       {
+        "id": "4",
+        "alt": "Laughing together in white and navy"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "A twirl in a cloud of smoke"
+       },
+       {
+        "id": "8",
+        "alt": "Walking through the smoke"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "Laughing in sunglasses"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Blue smoke",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "9",
+        "alt": "Close together in blue smoke"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "Smiling through the blue smoke"
+       },
+       {
+        "id": "11",
+        "alt": "Laughing by a blue wall"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The picket fence",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "A kiss on the forehead among the vines"
+       },
+       {
+        "id": "15",
+        "alt": "A hug at the picket fence"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "16",
+        "alt": "Close together by the fence"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "17",
+        "alt": "Leaning on a white picket fence, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "19",
+        "alt": "On a bench behind the picket fence"
+       },
+       {
+        "id": "21",
+        "alt": "By a café window"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "20",
+        "alt": "Laughing on the floor in the haze"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "24",
+        "alt": "Face to face against a bright window"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "25",
+        "alt": "Close faces through the haze"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A game of pool",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "29",
+        "alt": "Laughing at the pool table"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "32",
+        "alt": "Pool balls flying around the couple"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "33",
+        "alt": "He leans in for a kiss by the stone wall"
+       },
+       {
+        "id": "36",
+        "alt": "A laughing hug"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "27",
+        "alt": "Light streaming through the trees"
+       },
+       {
+        "id": "38",
+        "alt": "Close together on a stone ledge"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The village",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "42",
+        "alt": "A twirl of the dupatta in a round doorway"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "39",
+        "alt": "A kiss in a round window"
+       },
+       {
+        "id": "40",
+        "alt": "Sitting by an arched doorway"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "41",
+        "alt": "Sitting close in black and white outfits"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "46",
+        "alt": "A swirl of black dupatta by a bullock cart"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "44",
+        "alt": "Choosing sweets at a village shop"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "47",
+        "alt": "Silhouettes against the setting sun"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "48",
+        "alt": "Two hands reaching across red and blue light"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07411.jpg"
+   },
+   "3": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07432.jpg"
+   },
+   "4": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07445.jpg"
+   },
+   "7": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07500.jpg"
+   },
+   "8": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07512.jpg"
+   },
+   "5": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07466.jpg"
+   },
+   "9": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07543.jpg"
+   },
+   "10": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07556.jpg"
+   },
+   "11": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07588.jpg"
+   },
+   "14": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07642.jpg"
+   },
+   "15": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07646.jpg"
+   },
+   "16": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07695.jpg"
+   },
+   "17": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07710.jpg"
+   },
+   "19": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07758.jpg"
+   },
+   "21": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07892.jpg"
+   },
+   "20": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07793.jpg"
+   },
+   "24": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07961.jpg"
+   },
+   "25": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP07970.jpg"
+   },
+   "29": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08125.jpg"
+   },
+   "32": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08145.jpg"
+   },
+   "33": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08180.jpg"
+   },
+   "36": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08267.jpg"
+   },
+   "27": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08042.jpg"
+   },
+   "38": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08317.jpg"
+   },
+   "42": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08350.jpg"
+   },
+   "39": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08327.jpg"
+   },
+   "40": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08335.jpg"
+   },
+   "41": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08348.jpg"
+   },
+   "46": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08427.jpg"
+   },
+   "44": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08383.jpg"
+   },
+   "47": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08454.jpg"
+   },
+   "48": {
+    "src": "web site work - Low Images/pre weddings/Vishakha - Jagdeep/SHP08716 copy.jpg"
+   }
+  }
+ },
+ "Wedding-Garima-Vicky": {
+  "mood": "Misty rooftop light, a red lehenga twirl and pheras in motion.",
+  "cover": "18",
+  "chapters": [
+   {
+    "title": "Getting ready",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1",
+        "alt": "The bride seated by a lamp in her red lehenga"
+       },
+       {
+        "id": "11",
+        "alt": "The bride by the curtains, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "10",
+        "alt": "The bride beside a framed print"
+       },
+       {
+        "id": "13.2",
+        "alt": "The bride in red, looking at the camera"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "2",
+        "alt": "The bride with her girls"
+       },
+       {
+        "id": "4",
+        "alt": "The bride with her kaleere"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "12",
+        "alt": "The bride walking down the stairs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The rooftop",
+    "blocks": [
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "14",
+        "alt": "The bride twirling her lehenga on a misty rooftop"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3",
+        "alt": "The bride among plants on the terrace"
+       },
+       {
+        "id": "7",
+        "alt": "The couple in an embrace by the plants"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "The bride small on the misty rooftop"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "6.1",
+        "alt": "The groom holding the bride close"
+       },
+       {
+        "id": "6.4",
+        "alt": "A warm embrace"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "15",
+        "alt": "The couple under the wooden frame"
+       },
+       {
+        "id": "16",
+        "alt": "Sitting together under the frame"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "17.1",
+        "alt": "Hand in hand on the rooftop"
+       },
+       {
+        "id": "17.2",
+        "alt": "Walking together on the rooftop"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "6.2",
+        "alt": "The couple framed in a wooden arch"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The ceremony",
+    "blocks": [
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "9.2",
+        "alt": "The bride walking in under a canopy of flowers"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "18",
+        "alt": "The couple laughing in their garlands"
+       },
+       {
+        "id": "19",
+        "alt": "The pheras in motion"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "9.1",
+        "alt": "The couple seated at the ceremony"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0674.JPG",
+    "box": [
+     50,
+     62,
+     2199,
+     2750
+    ]
+   },
+   "11": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0684.JPG",
+    "box": [
+     187,
+     235,
+     2063,
+     2577
+    ]
+   },
+   "10": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0683.JPG",
+    "box": [
+     416,
+     343,
+     1834,
+     2469
+    ]
+   },
+   "13.2": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0686.JPG",
+    "box": [
+     1067,
+     1336,
+     2075,
+     2595
+    ]
+   },
+   "2": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0675.JPG"
+   },
+   "4": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0677.JPG",
+    "box": [
+     88,
+     110,
+     2161,
+     2702
+    ]
+   },
+   "12": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0685.JPG",
+    "box": [
+     251,
+     824,
+     1999,
+     1988
+    ]
+   },
+   "14": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0687.JPG"
+   },
+   "3": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0676.JPG"
+   },
+   "7": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0680.JPG"
+   },
+   "5": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0678.JPG",
+    "box": [
+     217,
+     872,
+     2033,
+     1940
+    ]
+   },
+   "6.1": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0679.JPG",
+    "box": [
+     2,
+     2,
+     1121,
+     1410
+    ]
+   },
+   "6.4": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0679.JPG",
+    "box": [
+     1081,
+     1356,
+     2248,
+     2810
+    ]
+   },
+   "15": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0688.JPG"
+   },
+   "16": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0689.JPG",
+    "box": [
+     50,
+     64,
+     2197,
+     2748
+    ]
+   },
+   "17.1": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0690.JPG",
+    "box": [
+     94,
+     641,
+     1119,
+     2175
+    ]
+   },
+   "17.2": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0690.JPG",
+    "box": [
+     1141,
+     641,
+     2163,
+     2175
+    ]
+   },
+   "6.2": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0679.JPG",
+    "box": [
+     1125,
+     2,
+     2248,
+     1352
+    ]
+   },
+   "9.2": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0682.JPG",
+    "box": [
+     2,
+     1496,
+     2248,
+     2810
+    ]
+   },
+   "18": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0691.JPG",
+    "box": [
+     80,
+     100,
+     2169,
+     2712
+    ]
+   },
+   "19": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0692.JPG"
+   },
+   "9.1": {
+    "src": "web site work - Low Images/hindu weddings/Garima - Vicky/IMG_0682.JPG",
+    "box": [
+     215,
+     253,
+     2033,
+     1239
+    ]
+   }
+  }
+ },
+ "Ring-Ceremony-Aayushi-Nikhil": {
+  "mood": "Lilac sequins, white flowers and pampas, and a ring exchanged among friends.",
+  "cover": "9",
+  "chapters": [
+   {
+    "title": "Getting ready",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "1.1",
+        "alt": "The bride in a lilac sequinned lehenga"
+       },
+       {
+        "id": "1.2",
+        "alt": "The bride beside a steel frame at night"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3.1",
+        "alt": "The couple in a hotel lobby"
+       },
+       {
+        "id": "3.6",
+        "alt": "The couple in a hotel corridor"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The ceremony",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "6",
+        "alt": "The couple at an arch of white flowers and pampas"
+       },
+       {
+        "id": "2",
+        "alt": "The groom on one knee, holding her hand"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "5",
+        "alt": "A raised hand and a cheer on stage"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "7",
+        "alt": "The ring slipped onto her finger"
+       },
+       {
+        "id": "9",
+        "alt": "Laughing under falling petals"
+       }
+      ]
+     },
+     {
+      "kind": "full",
+      "photos": [
+       {
+        "id": "4",
+        "alt": "The bride with her friends"
+       }
+      ]
+     },
+     {
+      "kind": "single",
+      "photos": [
+       {
+        "id": "8",
+        "alt": "The bride and her girls in a row"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The two of them",
+    "blocks": [
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3.2",
+        "alt": "A hug, in black and white"
+       },
+       {
+        "id": "3.5",
+        "alt": "Side by side, in black and white"
+       }
+      ]
+     },
+     {
+      "kind": "row",
+      "photos": [
+       {
+        "id": "3.3",
+        "alt": "The couple among the flowers"
+       },
+       {
+        "id": "3.4",
+        "alt": "Close together by a pink wall"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "photos": {
+   "1.1": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2668.JPG",
+    "box": [
+     2,
+     159,
+     542,
+     1543
+    ]
+   },
+   "1.2": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2668.JPG",
+    "box": [
+     1127,
+     1269,
+     2248,
+     2653
+    ]
+   },
+   "3.1": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     2,
+     2,
+     745,
+     1117
+    ]
+   },
+   "3.6": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     1506,
+     1764,
+     2248,
+     2810
+    ]
+   },
+   "6": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2673.JPG"
+   },
+   "2": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2669.JPG",
+    "box": [
+     338,
+     422,
+     1935,
+     2250
+    ]
+   },
+   "5": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2672.JPG",
+    "box": [
+     245,
+     819,
+     2005,
+     1993
+    ]
+   },
+   "7": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2674.JPG",
+    "box": [
+     102,
+     127,
+     2147,
+     2685
+    ]
+   },
+   "9": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2676.JPG",
+    "box": [
+     127,
+     157,
+     2123,
+     2655
+    ]
+   },
+   "4": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2671.JPG",
+    "box": [
+     114,
+     733,
+     2135,
+     2079
+    ]
+   },
+   "8": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2675.JPG"
+   },
+   "3.2": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     753,
+     2,
+     1496,
+     1117
+    ]
+   },
+   "3.5": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     753,
+     1764,
+     1496,
+     2810
+    ]
+   },
+   "3.3": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     1506,
+     2,
+     2248,
+     1117
+    ]
+   },
+   "3.4": {
+    "src": "web site work - Low Images/ring ceremany/Aayushi - Nikhil/IMG_2670 2.JPG",
+    "box": [
+     2,
+     1764,
+     743,
+     2810
+    ]
+   }
+  }
+ }
+}

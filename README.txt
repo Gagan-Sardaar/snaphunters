@@ -1,0 +1,325 @@
+SNAPHUNTERS WEBSITE (1 December 2026)
+=====================================
+
+White pages, colours taken from the photographs, one serif and one sans font, motion
+done in the stylesheet, and no JavaScript. Every story can be seen two ways:
+as a timeline or as a slideshow.
+
+
+WHERE THIS FOLDER IS
+--------------------
+For now it sits inside your old site folder ("Snaphunters - HTML"). Before you
+upload the old site to Cloudflare again, drag "Snaphunters - New" out into
+Downloads so it is not uploaded with it. Everything keeps working after the move.
+
+
+WHAT IS IN THIS FOLDER
+----------------------
+site/           The finished website. This is the folder you upload to Cloudflare Pages.
+                Pages: Home, Stories, Films, About, Contact, two pages per couple
+                (timeline and slideshow), a watch page per film and the two e-book pages
+                (linked from the footer).
+content.json    The words that change: each couple's names, type, city, year, story and film link.
+galleries.json  How each couple's story is laid out: chapters, photos, layouts, descriptions.
+build.py        Rebuilds every page in site/ from content.json and galleries.json (under a second).
+images.py       Makes the website's photos in site/img/ (400, 800, 1200 and 2000 px WebP files).
+src/            Stylesheet, fonts, logo, icons and e-book pictures used by the build.
+manifest.json   Written by images.py (every photo's sizes and fingerprint). Do not edit it.
+gallery-sheets/ One picture per couple showing every photo with its number (for galleries.json).
+
+
+LOOK AT IT
+----------
+On your Mac: double-click "Preview website.command". It starts a small local web
+server and opens the site at http://localhost:8000 in your browser. Close the
+Terminal window to stop it. (If macOS refuses to open it, right-click it > Open.)
+
+On your phone, without touching the live site:
+  Cloudflare dashboard > Workers & Pages > Create > Pages > Upload assets.
+  Create a NEW project (for example "snaphunters-v2") and drop in the site folder.
+  You get a pages.dev link to open on any phone. Your current site is not changed.
+
+
+OPTIONAL DETAILS
+----------------
+Every story already reads complete: its type (Wedding, Pre-wedding, Ring ceremony), the
+couple's names, a one-line mood written from their photos, and the photos in chapters.
+These can be added any time, and each one shows only once it is filled in:
+1. City and year for a couple (shown next to the type, for example "Wedding · Chandigarh · 2025").
+2. Two to four sentences about the couple (shown under the mood line).
+3. Short quotes from couples (see QUOTES FROM COUPLES below).
+4. Films for Amrit & Daisy, Karamjeet & Navjot, Aayushi & Nikhil, Jaineet & Manharsh
+   and Rahul & Simran (their pages have no "Watch the film" button yet).
+
+To add 1 and 2: open content.json, find the couple, and type between the quotes:
+    "city": "Chandigarh",
+    "year": "2025",
+    "story": "First paragraph.\n\nSecond paragraph."
+Then run:   python3 build.py
+
+To see yellow reminders on the pages wherever something is still empty, set
+SHOW_REMINDERS = True near the top of build.py and run build.py (set it back before
+publishing).
+
+
+TWO WAYS TO SEE A STORY
+-----------------------
+Every couple's page has a switch above the photos: Timeline, Slideshow.
+  Timeline   <page name>.html            The story's own page: the chapters in the order the
+                                         day happened.
+  Slideshow  <page name>-slideshow.html  One photo at a time on a dark stage, each over a soft
+                                         wash of its own colours. It plays by itself: photos
+                                         cross-fade every 5 seconds and slowly draw closer.
+                                         While it plays, everything else fades away after a
+                                         moment, leaving only the photo and a thin gold line
+                                         that times each photo. Tap the photo (phone) or point
+                                         at the top of the screen (computer) for Pause, Play and
+                                         Stop. Stop, or "Browse", to go through them by hand:
+                                         swipe on a phone or iPad; on a computer use the arrows,
+                                         the arrow keys or the trackpad.
+The Timeline/Slideshow switch opens the slideshow already playing. Tapping a photo in the
+timeline opens it in the slideshow without playing, so it stays on screen; in Safari and
+Chrome the photo grows from where it was into the full screen. To change the timing, edit
+SLIDE, FADE and LEAD near "Autoplay" in build.py (seconds per photo, cross-fade, loading
+ahead). Both show the same photos in the same order, straight from galleries.json, so there
+is nothing extra to edit.
+Search engines are pointed to the timeline page; the slideshow is a view of it.
+
+
+GALLERIES: galleries.json
+-------------------------
+Every couple's story is laid out from galleries.json, written after looking at all
+480 photos of the old site: a one-line mood under the names, then chapters in the
+order the day happened (Getting ready, Haldi, The Anand Karaj, The two of them ...).
+Each chapter is a list of blocks:
+    wide    one landscape photo across the whole screen
+    full    one landscape photo at page width
+    single  one photo, centred and narrower
+    row     two or three photos side by side, drawn at the same height
+Each photo has an "alt": a short description for screen readers and image search.
+"cover" is the photo on the couple's card on the Portfolio page.
+
+Photos are named by their number in the couple's folder of the old site, with the
+files sorted by name. gallery-sheets/<page name>.jpg shows every photo with its number;
+the ones already in the gallery have a green frame. Some old pages were album pages
+with several photos on one card: "9.2" is the second photo cut out of card 9, and its
+"box" in the "photos" list says where it is cut from.
+
+To change a gallery: edit galleries.json (move, add or remove photos, or change a
+block's "kind"), then run   python3 images.py   and then   python3 build.py
+images.py only resizes photos that are new or changed, so this takes seconds.
+
+
+CHANGE A COUPLE'S PHOTOS
+------------------------
+To replace a couple's gallery with your own photos instead:
+  1. Make a folder photos/<page name>/, for example photos/Wedding-Jatin-Shailja/
+  2. Copy in 20-30 photos, named in the order they should appear (01.jpg, 02.jpg ...).
+     Landscapes show full width, upright photos side by side in pairs,
+     and the first upright photo becomes the cover on the Portfolio page.
+  3. Run:   python3 images.py   and then   python3 build.py
+A photos folder overrides galleries.json for that couple (simple automatic layout).
+
+
+ADD A NEW WEDDING
+-----------------
+Copy one couple's block in content.json and change:
+  "slug"   the page address, for example "Wedding-Aman-Riya"
+  "type"   "Wedding", "Pre-wedding" or "Ring ceremony"
+  "names", "city", "year", "story", "film", and "order" (0 shows first on the homepage)
+Then give it photos: a photos/<page name>/ folder (see above) or a galleries.json entry.
+Run images.py and build.py. Its timeline and slideshow pages are made together.
+
+
+FILMS
+-----
+The Films page opens with the newest film's moving preview, then shows all the films in two
+columns, newest first, with a quiet filter (All films, Weddings, Pre-weddings, Ring
+ceremonies). Each film has its own page (<page name>-film.html): the film on a dark screen,
+its details, a link to the couple's photographs and more films. The YouTube player only
+loads when someone presses play, so the pages stay fast and nothing is sent to YouTube
+before that.
+
+"Watch the film" is always the same round play button with the film's length beside it,
+and a soft glow spreading from it every few seconds, so anyone can see at a glance that it
+plays a film. It sits under the couple's names, on the slideshow's last card ("Watch their
+film") and on the homepage ("Watch the films").
+
+The moving preview: the couple's photos dissolve into one another, each slowly moving closer,
+in a loop. It opens the Films page, and closes each couple's page that has a film ("Their
+story, in motion"). Computers and tablets show landscape photos only, filling the frame edge
+to edge: on a computer they fill the right two-thirds and fade into the dark on the left,
+where the words sit, so the couple is never behind the words; on a tablet the photo sits on
+top with the words below. Phones show four upright photos with the words below. Each photo
+loads three seconds before its turn, so the preview never slows a page down. Visitors whose
+phone asks for less motion see the first photo only.
+
+Every film's photos were chosen by hand in FILM_TEASERS in build.py, separately for computers
+(landscape) and phones (upright): the couple together where possible, moments across the
+day, and no crowds of guests. Couples with fewer than four strong landscape photos play two
+or three on computers (Vishakha & Mandeep and Sid & Jassu two; Harman & Jagwinder, Maninder &
+Gurinder, Harman & Minakshi and Garima & Vicky three) rather than show a weaker one. To
+change them, edit the lists; the first photo opens the preview. For example
+    'Wedding-Arshdeep-Tania': {'computer': ['31 50 22', '8 50 30', '18 50 40', '34 50 45'],
+                               'phone': ['28', '6', '20', '36']},
+Each photo is its number on gallery-sheets/<page name>.jpg. The two optional numbers after it
+say where to anchor the crop, across and down in percent: '31 50 22' keeps more of the top of
+photo 31 (0 0 is the top-left corner, 100 100 the bottom-right). Without them phones keep
+the upper part of a photo, where faces usually are, and computers the middle. An upright
+photo in a 'computer' list is skipped (build.py says so). A couple left out of FILM_TEASERS
+gets photos picked evenly through the day.
+Then run   python3 build.py
+
+To add a film: put its YouTube link in the couple's "film" in content.json. Optionally add
+    "film_length": 232,                         (seconds; shown as 3:52 on the picture)
+    "film_date": "2025-06-16T05:30:51-07:00",   (when it went up on YouTube)
+and "film_kind": "Wedding" when the film is a different kind from the photo story (as for
+Harman & Minakshi, whose photo story is a pre-wedding and whose film is the wedding).
+Then run   python3 build.py
+
+
+QUOTES FROM COUPLES
+-------------------
+Short quotes show on the homepage, on About and on each couple's own page.
+Open content.json and add a "quotes" list after the stories list, like this
+(note the comma after the ] that closes the stories):
+
+    ],
+    "quotes": [
+      {"text": "Their words, one or two sentences.", "names": "Jatin & Shailja",
+       "slug": "Wedding-Jatin-Shailja"}
+    ],
+    "ebook": ...
+
+"slug" is the couple's page name; leave it out for a quote with no story page.
+
+
+PHOTOS OUTSIDE THE STORIES
+--------------------------
+The big photos on the homepage, About, Contact and Films are chosen at the top of
+build.py: HERO, FILMS_BAND, STUDIO_PHOTO, ENQUIRY_BAND, CONTACT_PHOTO and FILM_PHOTOS.
+Each is a page name and a photo number from galleries.json (the number on
+gallery-sheets/<page name>.jpg), plus a short description of what it shows.
+Change one, then run   python3 build.py
+
+HERO_FOCUS is where the camera's focus point locks in the homepage opening, as a
+share of the photo's width and height from 0 to 1. It is set to the bride's face
+(0.60 across, 0.50 down). Update it whenever you change HERO.
+
+
+THE NAME AT THE TOP
+-------------------
+WORDMARK = True sets "Snaphunters" in type at the top of every page.
+WORDMARK = False shows the old logo picture (src/icons/logo.svg) instead.
+
+
+COLOURS AND TYPE
+----------------
+The colours were measured from the photographs: most of their colour is warm skin
+and gold tones (about 60%) and wedding reds (about 30%). The pages stay white so the
+photos carry the colour; the warm ivory, the ink and an antique gold (#87663a, from the
+jewellery and zari) echo them. Every text colour passes the WCAG AA contrast check.
+Headings use Cormorant Garamond Light (romantic and editorial), everything else Jost
+(clean and modern). Sizes grow smoothly from phone to large screen.
+All of it is at the top of src/site.css (":root").
+
+
+MOTION
+------
+All of it is in src/site.css (the "Motion" part at the end), with no JavaScript.
+  Opening    On the homepage the photo appears as if seen through the camera: the
+             focus point finds the bride, the picture pulls sharp, a soft flash fires
+             and the viewfinder lifts away (about two seconds).
+  Scrolling  Words and photos ease up as they come into view, photos settle into their
+             frames, photos in a row arrive one after another, wide photos drift a
+             little slower than the page, and a thin gold line at the top shows how far
+             through a story you are.
+  Slideshow  The photo in the middle is full size; the ones leaving shrink and fade, and the
+             colour wash behind them dissolves from one photo's colours into the next.
+             Playing, photos cross-fade and slowly draw closer.
+  Films      The play button breathes with a soft glow, the film preview dissolves from
+             photo to photo, and the chosen film's photo grows into the player.
+  Pages      Pages cross-fade, and a tapped photo grows into the slideshow.
+Only movement and fading are animated, which iPhones, iPads and computers draw on the
+graphics chip, so scrolling stays smooth. Browsers that cannot do scroll-linked motion
+show everything in place. Motion switches off for anyone who has asked their phone or
+computer for reduced motion. The photo at the top of a page never waits for it.
+
+
+SPEED
+-----
+- Each page carries only the styles it uses, inside the page, so the first screen
+  draws without waiting for another file.
+- Every photo file is named after a fingerprint of the photo, for example
+  img/Wedding-Arshdeep-Tania/34.6e5bb9b4-800.webp. A changed photo gets a new name,
+  so browsers keep photos for a year (site/_headers) and still see every change.
+- Phones get the smallest photo that looks sharp on their screen, and photos further
+  down a page load only as you get near them. In the slideshow the next photo
+  loads while you look at the current one, and while it plays each photo loads a few
+  seconds before its turn. The colour washes are tiny blurred copies (about 1 KB each,
+  made by images.py) that the browser stretches, so they cost almost nothing.
+- Chrome and Edge start opening the page you are about to visit when you point at or
+  near a link (speculation rules: plain data in each page, like the business details
+  for search engines).
+
+
+BEFORE THE SITE GOES LIVE: SET ITS ADDRESS
+------------------------------------------
+Open build.py and fill in SITE_URL near the top with the site's public address,
+for example   SITE_URL = 'https://snaphunters.in'   (no slash at the end).
+Then run   python3 build.py   again. That adds what search engines and AI search
+read: a canonical link on every page, site/sitemap.xml, the sitemap line in
+site/robots.txt, English/Hindi links between the two e-book pages, breadcrumbs,
+and a 1200 x 630 preview picture per page (site/share/) for WhatsApp, Instagram
+and Facebook link previews.
+After the site is live, add it to Google Search Console and Bing Webmaster Tools
+and submit the sitemap address (your address + /sitemap.xml).
+
+
+BUSINESS DETAILS
+----------------
+Phone, WhatsApp, email, Calendly and social links are at the top of build.py.
+WhatsApp currently uses +91 98782 81568 (the same as the phone number).
+
+"Check availability" is the main action everywhere: at the top right of every page on a
+computer, in a small button in the corner on phones and tablets (it appears once the first
+screen has scrolled away), on the homepage and in the "Tell us about your wedding" band. It
+opens WhatsApp with a message already written ("Hi Snaphunters, I'd like to check your
+availability. Date: City: Events:"), so a couple only fills in their details and presses send.
+The Contact page has no separate button: its list (WhatsApp, Phone, Email, Video call,
+Instagram) is the way in, and its WhatsApp line opens the same message. Change the message at
+AVAILABILITY near the top of build.py; set FLOATING_BUTTON = False to remove the corner button.
+"Or check availability on a video call" (under the button, in the footer, and the Video call
+line on Contact) opens the 30-minute Calendly call.
+
+
+EASY FOR EVERYONE
+-----------------
+The site is written for couples and families who are not used to websites:
+- The menu says Portfolio, Films, About and Contact.
+- The homepage offers two first steps (See our work, Check availability) and four pictures
+  to choose from: Weddings, Pre-weddings, Ring ceremonies and Films.
+- Short lines say what to do: "Choose a couple to see their day", "Scroll down for all the
+  photos, or tap any photo to see it larger", "Swipe, or use the arrows", "Tap the photo to
+  pause", "Choose one to watch it here". On a computer they say "click" instead of "tap".
+- Everything can be reached with a finger (44-pixel targets), with the keyboard, and with a
+  screen reader; text is large enough to read and passes contrast checks.
+
+
+REQUIREMENTS
+------------
+Python 3 (for the preview and build.py) and Pillow (for images.py):
+    python3 -m pip install --user pillow
+images.py finds the old site by itself when this folder sits beside it or inside it.
+If it is somewhere else:
+    python3 images.py "/path/to/Snaphunters - HTML"
+If images.py is stopped part way, run it again: it carries on where it left off.
+
+
+ADDRESSES AND REDIRECTS
+-----------------------
+The 17 story pages keep their old addresses; their slideshow pages sit beside them.
+site/_redirects sends the three old collection pages to the new Portfolio page
+(stories.html). site/_headers sets caching and basic security headers on Cloudflare Pages.
+site/404.html is shown for unknown addresses. site/robots.txt lets every search engine and
+AI search crawler in (Google, Bing, ChatGPT search, Perplexity, Claude).
