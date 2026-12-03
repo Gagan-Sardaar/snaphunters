@@ -102,6 +102,9 @@ SINGLE = '(min-width: 721px) 640px, calc(100vw - 48px)'
 CARD_TILE = '(min-width: 1200px) 270px, (min-width: 901px) calc(25vw - 28px), calc(50vw - 30px)'
 CARD_GRID = '(min-width: 1200px) 368px, (min-width: 901px) calc(33vw - 40px), calc(50vw - 32px)'
 SPLIT = '(min-width: 1200px) 560px, (min-width: 901px) calc(50vw - 80px), calc(100vw - 48px)'
+# The About photo: a landscape picture cropped to a 4:5 frame on wider screens is drawn
+# 1.875 times as wide as its frame (1.25 tall x 1.5 wide), so it asks for a larger file there.
+SPLIT_TALL = '(min-width: 1200px) 1050px, (min-width: 901px) calc(93.75vw - 150px), calc(100vw - 48px)'
 NEXT = '(min-width: 721px) 360px, 40vw'
 SINGLE_L = '(min-width: 1000px) 880px, calc(100vw - 48px)'
 THUMB = '(min-width: 721px) 16vw, 33vw'
@@ -1187,14 +1190,18 @@ def about():
             if SHOW_REMINDERS else '')
     body = '''<section class="page-head">
 <p class="label rise">About</p>
-<h1 class="display rise rise-2">Wedding photographs and films, <em>from Punjab</em></h1>
+<h1 class="display rise rise-2">We don’t just capture moments. <em>We tell stories.</em></h1>
 </section>
-<section class="section flush-top"><div class="wrap split-grid">
+<section class="section flush-top about-story"><div class="wrap split-grid">
 <figure class="split-photo rise rise-3">{img}{note}</figure>
 <div class="split-text prose rise rise-3">
-<p>Snap Hunters is a wedding photography and film studio based in Punjab. We have photographed more than 180 couples, and we are always looking forward to the next.</p>
-<p>The studio was founded by Gaurav Gopal, a civil engineer by qualification and a wedding photographer by heart, who started out as a freelance photographer in Punjab. His way of working still shapes ours: candid moments, gentle direction, and couples who feel comfortable being themselves in front of the camera.</p>
-<p>Every film we make is meant to be a time capsule: a way back to the laughter, the tears of joy and the small moments in between.</p>
+<p class="label">Based in Patiala · Creating memories worldwide</p>
+<p>Snap Hunters was born in 2018 from one simple passion: a love for capturing stories that deserve to be remembered forever. It began with our founder, Gaurav Gopal, a civil engineer by qualification and a wedding photographer by heart.</p>
+<p>We are a Patiala-based wedding photography and filmmaking team, devoted to documenting the beauty of love, emotions, and human connections. We believe every couple has a unique story worth telling, from the little glances and genuine laughter to the grand celebrations.</p>
+<p>Our approach goes beyond traditional wedding photography. We focus on authentic emotions, natural moments, and timeless visuals that let you relive your wedding day and share it with generations to come.</p>
+<p>With a creative eye and a storyteller’s instinct, we have had the privilege of capturing more than 180 couples and their stories across many destinations.</p>
+<p>At Snap Hunters, we don’t believe in simply taking pictures. We believe in preserving feelings, celebrating connections, and turning fleeting moments into lasting memories.</p>
+<p class="signoff">Your story. Our perspective. <em>Memories forever.</em></p>
 </div>
 </div></section>
 <section class="section band"><div class="wrap measure">
@@ -1207,9 +1214,9 @@ def about():
 </ul>
 </div></section>
 {quotes}
-{e}'''.format(img=img(key(slug, pid), SPLIT, alt, eager=True), note=note, quotes=quotes_block(), e=enquiry())
+{e}'''.format(img=img(key(slug, pid), SPLIT_TALL, alt, eager=True), note=note, quotes=quotes_block(), e=enquiry())
     page('about.html', 'About Snap Hunters · Wedding photographers in Punjab',
-         'Snap Hunters is a wedding photography and film studio in Punjab, founded by Gaurav Gopal. '
+         'Snap Hunters is a Patiala-based wedding photography and filmmaking team, founded in 2018 by Gaurav Gopal. '
          'More than 180 couples photographed across India.',
          body, current='about.html', share=share_image(key(*HERO[:2]), 'home'),
          data_ld=(business(), crumbs(('Home', 'index.html'), ('About', 'about.html'))))
